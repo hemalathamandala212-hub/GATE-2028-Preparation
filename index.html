@@ -1,33 +1,249 @@
+
+    
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>GATE 2028 Preparation</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GATE 2028 | Preparation Dashboard</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fc;
+    color: #17243c;
+}
+
+header {
+    background: #10264a;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h2 { font-size: 23px; }
+
+nav {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover { color: #8bbcff; }
+
+.hero {
+    background: linear-gradient(120deg, #10264a, #245da0);
+    color: white;
+    padding: 65px 7%;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #dceaff;
+    line-height: 1.8;
+}
+
+.hero button {
+    background: white;
+    color: #153b70;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 7px;
+    margin-top: 22px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.container { padding: 35px 7%; }
+
+.section-title {
+    margin-bottom: 20px;
+    color: #153b70;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: white;
+    padding: 23px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    border: 1px solid #e4eaf4;
+}
+
+.card h3 {
+    color: #17477f;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #65748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.goal {
+    background: #e4efff;
+    border-left: 5px solid #2465b5;
+    padding: 22px;
+    border-radius: 8px;
+    margin-top: 30px;
+    line-height: 1.7;
+}
+
+footer {
+    background: #10264a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+@media(max-width: 600px) {
+    .hero h1 { font-size: 28px; }
+    header { align-items: flex-start; }
+}
+</style>
 </head>
+
 <body>
 
-    <h1>Welcome to GATE 2028 Preparation</h1>
+<header>
+    <h2>GATE 2028</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#papers">Papers</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#resources">Resources</a>
+    </nav>
+</header>
 
-    <p>This website is dedicated to my GATE 2028 preparation.</p>
+<section class="hero" id="home">
+    <h1>Your GATE 2028 Preparation Dashboard</h1>
+    <p>
+        Welcome to your learning portal.<br>
+        Learn concepts, practise questions,
+        solve PYQs and revise consistently.
+    </p>
+    <button onclick="document.getElementById('subjects').scrollIntoView()">
+        Explore Subjects
+    </button>
+</section>
 
-    <h2>Target Papers</h2>
-    <ul>
-        <li>GATE Computer Science (CS)</li>
-        <li>GATE Data Science and Artificial Intelligence (DA)</li>
-    </ul>
+<section class="container" id="papers">
+    <h2 class="section-title">Target GATE Papers</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>GATE CS</h3>
+            <p>Computer Science and Information Technology.</p>
+        </div>
+        <div class="card">
+            <h3>GATE DA</h3>
+            <p>Data Science and Artificial Intelligence.</p>
+        </div>
+    </div>
+</section>
 
-    <h2>Subjects</h2>
-    <ul>
-        <li>General Aptitude</li>
-        <li>Engineering Mathematics</li>
-        <li>C Programming</li>
-        <li>Python Programming</li>
-        <li>Data Structures and Algorithms</li>
-        <li>Computer Science</li>
-        <li>Artificial Intelligence and Machine Learning</li>
-    </ul>
+<section class="container" id="subjects">
+    <h2 class="section-title">Study Subjects</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>General Aptitude</h3>
+            <p>Verbal, quantitative and analytical aptitude.</p>
+        </div>
+        <div class="card">
+            <h3>Engineering Mathematics</h3>
+            <p>Mathematical foundations and problem solving.</p>
+        </div>
+        <div class="card">
+            <h3>C Programming</h3>
+            <p>Programming fundamentals and problem solving.</p>
+        </div>
+        <div class="card">
+            <h3>Python Programming</h3>
+            <p>Python concepts and practical coding.</p>
+        </div>
+        <div class="card">
+            <h3>Data Structures</h3>
+            <p>Arrays, stacks, queues, trees and graphs.</p>
+        </div>
+        <div class="card">
+            <h3>Algorithms</h3>
+            <p>Searching, sorting and algorithm analysis.</p>
+        </div>
+        <div class="card">
+            <h3>Computer Science</h3>
+            <p>Operating systems, DBMS, networks and more.</p>
+        </div>
+        <div class="card">
+            <h3>AI and Machine Learning</h3>
+            <p>Artificial intelligence and machine learning concepts.</p>
+        </div>
+    </div>
+</section>
 
-    <h2>My Goal</h2>
-    <p>Learn concepts, practise questions, solve previous year questions and revise regularly.</p>
+<section class="container" id="resources">
+    <h2 class="section-title">Preparation Resources</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Study Notes</h3>
+            <p>Organised subject-wise notes and concepts.</p>
+        </div>
+        <div class="card">
+            <h3>Previous Year Questions</h3>
+            <p>Practise questions from previous GATE papers.</p>
+        </div>
+        <div class="card">
+            <h3>Study Timetable</h3>
+            <p>Plan your daily and weekly preparation.</p>
+        </div>
+        <div class="card">
+            <h3>Revision</h3>
+            <p>Review important concepts regularly.</p>
+        </div>
+    </div>
+
+    <div class="goal">
+        <h3>My GATE 2028 Goal</h3>
+        <p>
+            Build strong fundamentals, practise consistently,
+            solve previous year questions and prepare
+            systematically for GATE CS and DA.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>GATE 2028 Preparation Portal</p>
+    <p>Learn • Practise • Revise • Achieve</p>
+</footer>
 
 </body>
 </html>
