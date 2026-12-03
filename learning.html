@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learning Centre | GATE 2028</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f6fc;
+    color: #172554;
+}
+
+header {
+    background: #102b55;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+nav {
+    background: #173d70;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 22px;
+    margin: 18px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+h2 {
+    color: #174a87;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+}
+
+.subject {
+    background: #f8faff;
+    border: 1px solid #d8e2f0;
+    padding: 16px;
+    border-radius: 9px;
+}
+
+.subject h3 {
+    color: #174a87;
+}
+
+li {
+    margin-bottom: 9px;
+    line-height: 1.5;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #b8c8dc;
+    border-radius: 7px;
+    margin: 8px 0;
+}
+
+button {
+    background: #174a87;
+    color: white;
+    border: none;
+    padding: 11px 17px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+footer {
+    background: #102b55;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>GATE 2028 Learning Centre</h1>
+    <p>Learn Every Subject from Basics to Advanced Level</p>
+    <p>GATE Computer Science and Data Science & AI</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="cs.html">GATE CS</a>
+    <a href="da.html">GATE DA</a>
+    <a href="materials.html">Study Materials</a>
+    <a href="programming.html">Programming</a>
+    <a href="planner.html">Study Planner</a>
+</nav>
+
+<div class="container">
+
+<section class="card">
+    <h2>Welcome to the Learning Centre</h2>
+
+    <p>
+        This section provides a structured learning path
+        for GATE CS and GATE DA aspirants.
+    </p>
+
+    <p>
+        Start with basic concepts, understand each topic,
+        practise questions and gradually move towards
+        advanced concepts.
+    </p>
+</section>
+
+<section class="card">
+    <h2>How to Learn a Subject</h2>
+
+    <ol>
+        <li>Understand the complete subject syllabus.</li>
+        <li>Start with prerequisite concepts.</li>
+        <li>Learn topics in the correct sequence.</li>
+        <li>Prepare short notes and formula sheets.</li>
+        <li>Solve topic-wise practice questions.</li>
+        <li>Practise GATE previous year questions.</li>
+        <li>Revise regularly and take mock tests.</li>
+    </ol>
+</section>
+
+<section class="card">
+    <h2>GATE CS Learning Roadmap</h2>
+
+    <div class="grid">
+
+        <div class="subject">
+            <h3>1. Engineering Mathematics</h3>
+            <ul>
+                <li>Discrete Mathematics</li>
+                <li>Linear Algebra</li>
+                <li>Calculus</li>
+                <li>Probability and Statistics</li>
+            </ul>
+        </div>
+
+        <div class="subject">
+            <h3>2. Digital Logic</h3>
+            <ul>
+                <li>Number Systems</li>
+                <li>Boolean Algebra</li>
+                <li>Logic Gates</li>
+                <li>Combinational Circuits</li>
+                <li>Sequential Circuits</li>
+            </ul>
+        </div>
+
+        <div class="subject">
+            <h3>3. Computer Organization</h3>
+            <ul>
+                <li>Computer Architecture</li>
+                <li>Instruction Sets</li>
+                <li>CPU Organization</li>
+                <li>Memory Hierarchy</li>
+                <li>Input and Output</li>
+            </ul>
+        </div>
+
+        <div class="subject">
+            <h3>4. Programming and DSA</h3>
+            <ul>
+                <li>C Programming</li>
+                <li>Arrays and Strings</li>
+                <li>Linked Lists</li>
+                <li>Stacks and Queues</li>
+                <li>Trees and Graphs</li>
+            </ul>
+        </div>
+
+        <div class="subject">
+            <h3>5. Algorithms</h3>
+            <ul>
+                <li>Searching and Sorting</li>
+                <li>Greedy Algorithms</li>
+                <li>Dynamic Programming</li>
+                <li>Graph Algorithms</li>
+                <li>Time Complexity</li>
+            </ul>
+        </div>
+
+        <div class="subject">
+            <h3>6. Operating Systems</h3>
+            <ul>
+                <li>Processes and Threads</li>
+                <li>CPU Scheduling</li>
+                <li>Synchronization</li>
+                <li>Deadlocks</li>
+                <li>Memory Management</li>
+            </ul>
+        </div>
+
+        <div class="subject">
+            <h3>7. DBMS</h3>
+            <ul>
+                <li>ER Model</li>
+                <li>Relational Model</li>
+                <li>SQL</li>
+                <li>Normalization</li>
+                <li>Transactions</li>
+            </ul>
+        </div>
+
+        <div class="subject">
+            <h3>8. Computer Networks</h3>
+            <ul>
+                <li>Network Models</li>
+                <li>Data Link Layer</li>
+                <li>Network Layer</li>
+                <li>Transport Layer</li>
+                <li>Application Layer</li>
+            </ul>
+        </div>
+
+        <div class="subject">
+            <h3>9. Theory of Computation</h3>
+            <ul>
+                <li>Finite Automata</li>
+                <li>Regular Expressions</li>
+                <li>Context-Free Grammars</li>
+                <li>Pushdown Automata</li>
+                <li>Turing Machines</li>
+            </ul>
+        </div>
+
+        <div class="subject">
+            <h3>10. Compiler Design</h3>
+            <ul>
+                <li>Lexical Analysis</li>
+                <li>Parsing</li>
+                <li>Syntax-Directed Translation</li>
+                <li>Intermediate Code</li>
+                <li>Code Optimization</li>
+            </ul>
+        </div>
+
+        <div class="subject">
+            <h3>11. General Aptitude</h3>
+            <ul>
+                <li>Verbal Ability</li>
+                <li>Quantitative Aptitude</li>
+                <li>Logical Reasoning</li>
+                <li>Numerical Ability</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<section class="card">
+    <h2>GATE DA Learning Roadmap</h2>
+
+    <div class="grid">
+
+        <div class="subject">
+            <h3>1. Probability and Statistics</h3>
+            <ul>
+                <li>Probability</li>
+                <li>Random Variables</li>
+                <li>Probability Distributions</li>
+                <li>Descriptive Statistics</li>
+                <li>Hypothesis Testing</li>
+            </ul>
+        </div>
+
+        <div class="subject">
+            <h3>2. Linear Algebra</h3>
+            <ul>
+                <li>Matrices</li>
+                <li>Determinants</li>
+                <li>Vector Spaces</li>
+                <li>Eigenvalues</li>
+                <li>Eigenvectors</li>
+            </ul>
+        </div>
+
+        <div class="subject">
+            <h3>3. Calculus and Optimization</h3>
+            <ul>
+                <li>Limits</li>
+                <li>Continuity</li>
+                <li>Differentiation</li>
+                <li>Integration</li>
+                <li>Optimization</li>
+            </ul>
+        </div>
+
+        <div class="subject">
+            <h3>4. Programming and DSA</h3>
+            <ul>
+                <li>Python Programming</li>
+                <li>Basic Data Structures</li>
+                <li>Stacks and Queues</li>
+                <li>Trees and Graphs</li>
+                <li>Algorithms</li>
+            </ul>
+        </div>
+
+        <div class="subject">
+            <h3>5. Database Management</h3>
+            <ul>
+                <li>ER Model</li>
+                <li>Relational Model</li>
+                <li>SQL</li>
+                <li>Normalization</li>
+                <li>Transactions</li>
+            </ul>
+        </div>
+
+        <div class="subject">
+            <h3>6. Machine Learning</h3>
+            <ul>
+                <li>Supervised Learning</li>
+                <li>Unsupervised Learning</li>
+                <li>Regression</li>
+                <li>Classification</li>
+                <li>Clustering</li>
+            </ul>
+        </div>
+
+        <div class="subject">
+            <h3>7. Artificial Intelligence</h3>
+            <ul>
+                <li>Search Algorithms</li>
+                <li>Knowledge Representation</li>
+                <li>Reasoning</li>
+                <li>AI Fundamentals</li>
+            </ul>
+        </div>
+
+        <div class="subject">
+            <h3>8. General Aptitude</h3>
+            <ul>
+                <li>Verbal Ability</li>
+                <li>Quantitative Aptitude</li>
+                <li>Logical Reasoning</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<section class="card">
+    <h2>Learning Checklist</h2>
+
+    <p>Mark the learning activities you complete.</p>
+
+    <label><input type="checkbox"> Read the topic</label><br><br>
+    <label><input type="checkbox"> Understand the concepts</label><br><br>
+    <label><input type="checkbox"> Prepare short notes</label><br><br>
+    <label><input type="checkbox"> Practise questions</label><br><br>
+    <label><input type="checkbox"> Solve GATE PYQs</label><br><br>
+    <label><input type="checkbox"> Revise the topic</label>
+</section>
+
+<section class="card">
+    <h2>Important Study Strategy</h2>
+
+    <ul>
+        <li>Do not skip fundamental concepts.</li>
+        <li>Understand before memorising formulas.</li>
+        <li>Practise numerical questions regularly.</li>
+        <li>Maintain a separate mistake notebook.</li>
+        <li>Revise previously completed subjects.</li>
+        <li>Attempt regular mock tests.</li>
+    </ul>
+</section>
+
+</div>
+
+<footer>
+    <p>GATE 2028 Preparation Website</p>
+    <p>Learning Centre</p>
+</footer>
+
+</body>
+</html>
