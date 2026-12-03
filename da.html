@@ -3,117 +3,145 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GATE DA | Preparation</title>
+<title>GATE DA | GATE 2028 Preparation</title>
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+:root{
+  --navy:#102747;
+  --blue:#1d4e89;
+  --light:#f3f6fb;
+  --white:#fff;
+  --text:#243247;
+  --muted:#64748b;
+  --border:#dce4ef;
+  --green:#16845b;
 }
-
-body {
-    font-family: Arial, sans-serif;
-    background: #f3f6fc;
-    color: #17243c;
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--light);
+  color:var(--text);
+  line-height:1.6;
 }
-
-header {
-    background: #10264a;
-    color: white;
-    padding: 20px 7%;
+header{
+  background:var(--navy);
+  color:white;
+  text-align:center;
+  padding:26px 18px;
 }
-
-header h1 {
-    font-size: 27px;
-    margin-bottom: 12px;
+header h1{margin:0 0 7px;font-size:29px}
+header p{margin:0;color:#dce8f7}
+nav{
+  background:white;
+  padding:12px;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:9px;
+  border-bottom:1px solid var(--border);
 }
-
-nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 18px;
+nav a{
+  color:var(--navy);
+  text-decoration:none;
+  font-size:13px;
+  font-weight:bold;
+  padding:7px 10px;
+  border-radius:6px;
 }
-
-nav a {
-    color: white;
-    text-decoration: none;
-    font-size: 14px;
+nav a:hover{background:#eaf1fa}
+.container{max-width:1100px;margin:auto;padding:20px 15px}
+.panel,.subject,.resource-card{
+  background:white;
+  border:1px solid var(--border);
+  border-radius:11px;
+  padding:18px;
+  margin-bottom:16px;
 }
-
-nav a:hover {
-    color: #8bbcff;
+h2{color:var(--navy);margin-top:0}
+h3{color:var(--blue)}
+.info{
+  background:#eaf2fc;
+  border-left:4px solid var(--blue);
+  padding:12px 15px;
+  border-radius:5px;
+  margin:14px 0;
 }
-
-.hero {
-    background: linear-gradient(120deg, #10264a, #245da0);
-    color: white;
-    padding: 45px 7%;
+.stats{display:flex;flex-wrap:wrap;gap:12px;margin:15px 0}
+.stat{
+  flex:1;
+  min-width:130px;
+  background:white;
+  border:1px solid var(--border);
+  border-radius:9px;
+  padding:13px;
+  text-align:center;
 }
-
-.hero h2 {
-    font-size: 30px;
-    margin-bottom: 12px;
+.stat strong{display:block;color:var(--navy);font-size:22px}
+progress{width:100%;height:13px;accent-color:var(--green)}
+#progressText{font-weight:bold;color:var(--green)}
+input[type="search"]{
+  width:100%;
+  padding:12px;
+  border:1px solid var(--border);
+  border-radius:8px;
+  font-size:15px;
+  margin:8px 0 18px;
 }
-
-.hero p {
-    line-height: 1.7;
-    color: #dceaff;
+details{
+  border:1px solid var(--border);
+  border-radius:8px;
+  margin:10px 0;
+  background:white;
 }
-
-main {
-    padding: 35px 7%;
+summary{
+  cursor:pointer;
+  padding:13px;
+  color:var(--navy);
+  font-weight:bold;
 }
-
-.section-title {
-    color: #17477f;
-    margin-bottom: 20px;
+.topic-list{padding:0 16px 14px}
+.topic-list label{
+  display:block;
+  padding:7px 0;
+  border-bottom:1px solid #edf1f6;
 }
-
-.cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 18px;
+input[type="checkbox"]{
+  margin-right:8px;
+  accent-color:var(--green);
 }
-
-.card {
-    background: white;
-    padding: 22px;
-    border-radius: 12px;
-    border: 1px solid #e1e8f2;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+.resource-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:13px;
 }
-
-.card h3 {
-    color: #17477f;
-    margin-bottom: 12px;
+.resource-card{margin:0}
+.resource-card h3{margin-top:0}
+.resource-card p{font-size:14px;color:var(--muted)}
+.button-link{
+  display:inline-block;
+  background:var(--navy);
+  color:white;
+  padding:8px 12px;
+  border-radius:6px;
+  text-decoration:none;
+  font-size:13px;
+  margin-top:5px;
 }
-
-.card p {
-    color: #65748b;
-    font-size: 14px;
-    line-height: 1.7;
+a{color:var(--blue)}
+.small{font-size:13px;color:var(--muted)}
+footer{
+  background:var(--navy);
+  color:#dce8f7;
+  text-align:center;
+  padding:18px;
+  margin-top:25px;
+  font-size:13px;
 }
-
-.back {
-    display: inline-block;
-    color: #2465b5;
-    text-decoration: none;
-    margin-bottom: 25px;
-}
-
-footer {
-    background: #10264a;
-    color: white;
-    text-align: center;
-    padding: 25px;
-    margin-top: 35px;
-}
-
-@media(max-width: 600px) {
-    .hero h2 {
-        font-size: 25px;
-    }
+@media(max-width:600px){
+  header h1{font-size:24px}
+  .container{padding:13px 10px}
+  .panel,.subject{padding:14px}
 }
 </style>
 </head>
@@ -121,109 +149,481 @@ footer {
 <body>
 
 <header>
-    <h1>GATE 2028</h1>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="cs.html">GATE CS</a>
-        <a href="da.html">GATE DA</a>
-    </nav>
+  <h1>GATE DA Preparation</h1>
+  <p>Data Science and Artificial Intelligence | GATE 2028</p>
 </header>
 
-<section class="hero">
-    <h2>GATE Data Science and AI</h2>
+<nav>
+  <a href="index.html">Home</a>
+  <a href="cs.html">GATE CS</a>
+  <a href="da.html">GATE DA</a>
+  <a href="materials.html">Study Materials</a>
+  <a href="learning.html">Learning Centre</a>
+  <a href="programming.html">Programming Centre</a>
+  <a href="resources.html">Resources</a>
+  <a href="practice.html">Practice Centre</a>
+  <a href="pyqs.html">PYQs</a>
+  <a href="planner.html">Study Planner</a>
+  <a href="progress.html">Progress Tracker</a>
+</nav>
 
-    <p>
-        Welcome to the GATE DA preparation section.
-        Build strong mathematical, programming
-        and analytical foundations.
-    </p>
+<main class="container">
+
+<section class="panel">
+  <h2>About GATE DA</h2>
+  <p>
+    GATE Data Science and Artificial Intelligence tests knowledge
+    of mathematics, statistics, programming, data structures,
+    algorithms, databases, machine learning and artificial intelligence.
+  </p>
+
+  <div class="info">
+    <strong>Important syllabus note:</strong>
+    This page uses the revised GATE 2027 DA syllabus as a provisional
+    reference. The official GATE 2028 syllabus must be checked when
+    it is released. Do not assume the syllabus will remain unchanged.
+  </div>
+
+  <div class="stats">
+    <div class="stat"><strong>100</strong>Total marks</div>
+    <div class="stat"><strong>15</strong>General Aptitude marks</div>
+    <div class="stat"><strong>85</strong>DA subject marks</div>
+  </div>
 </section>
 
-<main>
+<section class="panel">
+  <h2>My DA Syllabus Progress</h2>
+  <progress id="progressBar" value="0" max="100"></progress>
+  <p id="progressText">0% completed</p>
+  <p class="small">
+    Tick topics as you complete them. Progress is saved in this browser
+    on this device.
+  </p>
+  <button onclick="resetProgress()">Reset checkboxes</button>
+</section>
 
-    <a class="back" href="index.html">
-        ← Back to Home
-    </a>
+<section class="panel">
+  <h2>Search Syllabus Topics</h2>
+  <input type="search" id="searchBox"
+    placeholder="Search topics, e.g. Bayes theorem, Python, PCA...">
+  <p class="small">
+    Enter a keyword to filter the subject topics.
+  </p>
+</section>
 
-    <h2 class="section-title">
-        GATE DA Study Subjects
-    </h2>
+<section id="syllabus">
 
-    <div class="cards">
+<h2>GATE DA Syllabus</h2>
 
-        <div class="card">
-            <h3>Probability and Statistics</h3>
-            <p>
-                Probability, random variables,
-                distributions, expectation and statistics.
-            </p>
-        </div>
+<div class="subject">
+<details open>
+<summary>1. Probability and Statistics</summary>
+<div class="topic-list">
+<label><input type="checkbox">Counting: permutations and combinations</label>
+<label><input type="checkbox">Probability axioms</label>
+<label><input type="checkbox">Sample space and events</label>
+<label><input type="checkbox">Independent and mutually exclusive events</label>
+<label><input type="checkbox">Marginal, conditional and joint probability</label>
+<label><input type="checkbox">Bayes theorem</label>
+<label><input type="checkbox">Conditional expectation and variance</label>
+<label><input type="checkbox">Mean, median and mode</label>
+<label><input type="checkbox">Standard deviation</label>
+<label><input type="checkbox">Correlation and covariance</label>
+<label><input type="checkbox">Random variables</label>
+<label><input type="checkbox">Discrete random variables and probability mass functions</label>
+<label><input type="checkbox">Uniform distribution</label>
+<label><input type="checkbox">Bernoulli distribution</label>
+<label><input type="checkbox">Binomial distribution</label>
+<label><input type="checkbox">Continuous random variables and probability distribution functions</label>
+<label><input type="checkbox">Continuous uniform distribution</label>
+<label><input type="checkbox">Exponential distribution</label>
+<label><input type="checkbox">Poisson distribution</label>
+<label><input type="checkbox">Normal and standard normal distributions</label>
+<label><input type="checkbox">t-distribution</label>
+<label><input type="checkbox">Chi-squared distribution</label>
+<label><input type="checkbox">Cumulative distribution function</label>
+<label><input type="checkbox">Conditional PDF</label>
+<label><input type="checkbox">Central limit theorem</label>
+<label><input type="checkbox">Confidence interval</label>
+<label><input type="checkbox">z-test</label>
+<label><input type="checkbox">t-test</label>
+<label><input type="checkbox">Chi-squared test</label>
+</div>
+</details>
+</div>
 
-        <div class="card">
-            <h3>Linear Algebra</h3>
-            <p>
-                Matrices, vectors, determinants,
-                eigenvalues and eigenvectors.
-            </p>
-        </div>
+<div class="subject">
+<details>
+<summary>2. Linear Algebra</summary>
+<div class="topic-list">
+<label><input type="checkbox">Vector spaces</label>
+<label><input type="checkbox">Subspaces</label>
+<label><input type="checkbox">Linear dependence and independence of vectors</label>
+<label><input type="checkbox">Matrices and their properties</label>
+<label><input type="checkbox">Projection matrix</label>
+<label><input type="checkbox">Orthogonal matrix</label>
+<label><input type="checkbox">Idempotent matrix</label>
+<label><input type="checkbox">Partitioned matrix and its properties</label>
+<label><input type="checkbox">Quadratic forms</label>
+<label><input type="checkbox">Systems of linear equations and solutions</label>
+<label><input type="checkbox">Gaussian elimination</label>
+<label><input type="checkbox">Eigenvalues and eigenvectors</label>
+<label><input type="checkbox">Determinants</label>
+<label><input type="checkbox">Rank and nullity</label>
+<label><input type="checkbox">Projections</label>
+<label><input type="checkbox">LU decomposition</label>
+<label><input type="checkbox">Singular value decomposition (SVD)</label>
+</div>
+</details>
+</div>
 
-        <div class="card">
-            <h3>Calculus and Optimization</h3>
-            <p>
-                Functions, derivatives,
-                integration and optimization.
-            </p>
-        </div>
+<div class="subject">
+<details>
+<summary>3. Calculus and Optimization</summary>
+<div class="topic-list">
+<label><input type="checkbox">Functions of a single variable</label>
+<label><input type="checkbox">Limits</label>
+<label><input type="checkbox">Continuity</label>
+<label><input type="checkbox">Differentiability</label>
+<label><input type="checkbox">Taylor series</label>
+<label><input type="checkbox">Maxima and minima</label>
+<label><input type="checkbox">Optimization involving a single variable</label>
+</div>
+</details>
+</div>
 
-        <div class="card">
-            <h3>Programming in Python</h3>
-            <p>
-                Python fundamentals, functions,
-                data handling and programming.
-            </p>
-        </div>
+<div class="subject">
+<details>
+<summary>4. Programming, Data Structures and Algorithms</summary>
+<div class="topic-list">
+<label><input type="checkbox">Programming in Python</label>
+<label><input type="checkbox">Basic data structures</label>
+<label><input type="checkbox">Stacks</label>
+<label><input type="checkbox">Queues</label>
+<label><input type="checkbox">Linked lists</label>
+<label><input type="checkbox">Trees</label>
+<label><input type="checkbox">Hash tables</label>
+<label><input type="checkbox">Linear search</label>
+<label><input type="checkbox">Binary search</label>
+<label><input type="checkbox">Selection sort</label>
+<label><input type="checkbox">Bubble sort</label>
+<label><input type="checkbox">Insertion sort</label>
+<label><input type="checkbox">Divide and conquer</label>
+<label><input type="checkbox">Merge sort</label>
+<label><input type="checkbox">Quick sort</label>
+<label><input type="checkbox">Introduction to graph theory</label>
+<label><input type="checkbox">Basic graph algorithms</label>
+<label><input type="checkbox">Graph traversals</label>
+<label><input type="checkbox">Shortest path algorithms</label>
+</div>
+</details>
+</div>
 
-        <div class="card">
-            <h3>Data Structures and Algorithms</h3>
-            <p>
-                Arrays, stacks, queues, trees,
-                graphs, searching and sorting.
-            </p>
-        </div>
+<div class="subject">
+<details>
+<summary>5. Database Management and Warehousing</summary>
+<div class="topic-list">
+<label><input type="checkbox">Entity Relationship (ER) model</label>
+<label><input type="checkbox">Relational model</label>
+<label><input type="checkbox">Relational algebra</label>
+<label><input type="checkbox">Tuple relational calculus</label>
+<label><input type="checkbox">SQL</label>
+<label><input type="checkbox">Integrity constraints</label>
+<label><input type="checkbox">Normal forms</label>
+<label><input type="checkbox">File organization</label>
+<label><input type="checkbox">Indexing</label>
+<label><input type="checkbox">Data types</label>
+<label><input type="checkbox">Data transformation</label>
+<label><input type="checkbox">Normalization</label>
+<label><input type="checkbox">Discretization</label>
+<label><input type="checkbox">Sampling</label>
+<label><input type="checkbox">Compression</label>
+<label><input type="checkbox">Data warehouse modelling</label>
+<label><input type="checkbox">Schemas for multidimensional data models</label>
+<label><input type="checkbox">Concept hierarchies</label>
+<label><input type="checkbox">Measures: categorization and computations</label>
+</div>
+</details>
+</div>
 
-        <div class="card">
-            <h3>Database Management</h3>
-            <p>
-                Database concepts, SQL,
-                relational models and queries.
-            </p>
-        </div>
+<div class="subject">
+<details>
+<summary>6. Machine Learning</summary>
+<div class="topic-list">
 
-        <div class="card">
-            <h3>Machine Learning</h3>
-            <p>
-                Supervised learning, unsupervised
-                learning, regression and classification.
-            </p>
-        </div>
+<h3>Supervised Learning</h3>
+<label><input type="checkbox">Regression and classification problems</label>
+<label><input type="checkbox">Simple linear regression</label>
+<label><input type="checkbox">Multiple linear regression</label>
+<label><input type="checkbox">Ridge regression</label>
+<label><input type="checkbox">Logistic regression</label>
+<label><input type="checkbox">k-nearest neighbour (KNN)</label>
+<label><input type="checkbox">Naive Bayes classifier</label>
+<label><input type="checkbox">Linear discriminant analysis (LDA)</label>
+<label><input type="checkbox">Support vector machine (SVM)</label>
+<label><input type="checkbox">Decision trees</label>
+<label><input type="checkbox">Bias-variance trade-off</label>
+<label><input type="checkbox">Cross-validation methods</label>
+<label><input type="checkbox">Leave-one-out cross-validation (LOO)</label>
+<label><input type="checkbox">k-fold cross-validation</label>
+<label><input type="checkbox">Multi-layer perceptron</label>
+<label><input type="checkbox">Feed-forward neural network</label>
 
-        <div class="card">
-            <h3>Artificial Intelligence</h3>
-            <p>
-                Search methods, reasoning,
-                knowledge representation and AI concepts.
-            </p>
-        </div>
+<h3>Unsupervised Learning</h3>
+<label><input type="checkbox">Clustering algorithms</label>
+<label><input type="checkbox">k-means clustering</label>
+<label><input type="checkbox">k-medoid clustering</label>
+<label><input type="checkbox">Hierarchical clustering</label>
+<label><input type="checkbox">Top-down and bottom-up approaches</label>
+<label><input type="checkbox">Single-linkage clustering</label>
+<label><input type="checkbox">Multiple-linkage clustering</label>
+<label><input type="checkbox">Dimensionality reduction</label>
+<label><input type="checkbox">Principal component analysis (PCA)</label>
 
-    </div>
+</div>
+</details>
+</div>
+
+<div class="subject">
+<details>
+<summary>7. Artificial Intelligence</summary>
+<div class="topic-list">
+<label><input type="checkbox">Search algorithms</label>
+<label><input type="checkbox">Uninformed search</label>
+<label><input type="checkbox">Informed search</label>
+<label><input type="checkbox">Adversarial search</label>
+<label><input type="checkbox">Propositional logic</label>
+<label><input type="checkbox">Predicate logic</label>
+<label><input type="checkbox">Reasoning under uncertainty</label>
+<label><input type="checkbox">Conditional independence representation</label>
+<label><input type="checkbox">Exact inference through variable elimination</label>
+<label><input type="checkbox">Approximate inference through sampling</label>
+</div>
+</details>
+</div>
+
+<div class="subject">
+<details>
+<summary>8. General Aptitude</summary>
+<div class="topic-list">
+
+<h3>Verbal Aptitude</h3>
+<label><input type="checkbox">English grammar</label>
+<label><input type="checkbox">Vocabulary</label>
+<label><input type="checkbox">Reading comprehension</label>
+<label><input type="checkbox">Verbal reasoning</label>
+
+<h3>Quantitative Aptitude</h3>
+<label><input type="checkbox">Numerical computation</label>
+<label><input type="checkbox">Numerical estimation</label>
+<label><input type="checkbox">Data interpretation</label>
+<label><input type="checkbox">Quantitative reasoning</label>
+
+<h3>Analytical Aptitude</h3>
+<label><input type="checkbox">Logical reasoning</label>
+<label><input type="checkbox">Analytical reasoning</label>
+
+<h3>Spatial Aptitude</h3>
+<label><input type="checkbox">Shape transformations</label>
+<label><input type="checkbox">Pattern recognition</label>
+<label><input type="checkbox">Spatial reasoning</label>
+
+</div>
+</details>
+</div>
+
+</section>
+
+<section class="panel" id="preparation">
+<h2>Preparation Resources</h2>
+<p>
+The syllabus tells you what to study. These pages help you learn,
+practise and track your preparation.
+</p>
+
+<div class="resource-grid">
+
+<div class="resource-card">
+<h3>Study Materials</h3>
+<p>Topic-wise explanations, mathematics, statistics, formulas,
+ML concepts and solved examples.</p>
+<a class="button-link" href="materials.html">Open Study Materials</a>
+</div>
+
+<div class="resource-card">
+<h3>Learning Centre</h3>
+<p>Subject-wise learning order, roadmaps and preparation strategy.</p>
+<a class="button-link" href="learning.html">Open Learning Centre</a>
+</div>
+
+<div class="resource-card">
+<h3>Programming Centre</h3>
+<p>Learn programming fundamentals and build coding skills.</p>
+<a class="button-link" href="programming.html">Open Programming Centre</a>
+</div>
+
+<div class="resource-card">
+<h3>Python Learning</h3>
+<p>Learn Python basics, intermediate concepts and programming practice.</p>
+<a class="button-link" href="python.html">Open Python</a>
+</div>
+
+<div class="resource-card">
+<h3>DSA Learning</h3>
+<p>Study data structures, algorithms and problem-solving concepts.</p>
+<a class="button-link" href="dsa.html">Open DSA</a>
+</div>
+
+<div class="resource-card">
+<h3>Practice Centre</h3>
+<p>Practise topic-wise questions and test your understanding.</p>
+<a class="button-link" href="practice.html">Open Practice Centre</a>
+</div>
+
+<div class="resource-card">
+<h3>Previous Year Questions</h3>
+<p>Practise previous GATE questions and understand exam patterns.</p>
+<a class="button-link" href="pyqs.html">Open PYQs</a>
+</div>
+
+<div class="resource-card">
+<h3>Study Planner</h3>
+<p>Organize your daily and weekly preparation schedule.</p>
+<a class="button-link" href="planner.html">Open Study Planner</a>
+</div>
+
+<div class="resource-card">
+<h3>Progress Tracker</h3>
+<p>Review your preparation progress and completed work.</p>
+<a class="button-link" href="progress.html">Open Progress Tracker</a>
+</div>
+
+<div class="resource-card">
+<h3>Learning Resources</h3>
+<p>Find books, video lectures, tutorials and useful learning websites.</p>
+<a class="button-link" href="resources.html">Open Resources</a>
+</div>
+
+</div>
+</section>
+
+<section class="panel" id="references">
+<h2>Official References</h2>
+<p>Use official sources to verify the syllabus, exam pattern and question papers.</p>
+
+<ul>
+<li>
+<a href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus"
+target="_blank" rel="noopener">
+Official GATE 2027 Test Papers and Syllabus
+</a>
+<p class="small">
+Select DA — Data Science and Artificial Intelligence.
+</p>
+</li>
+
+<li>
+<a href="https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/DA_GATE2027_Syllabus.pdf"
+target="_blank" rel="noopener">
+GATE 2027 DA Syllabus PDF
+</a>
+</li>
+
+<li>
+<a href="https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/GA_GATE2027_Syllabus.pdf"
+target="_blank" rel="noopener">
+GATE 2027 General Aptitude Syllabus PDF
+</a>
+</li>
+
+<li>
+<a href="https://gate2027.iitm.ac.in/question_paper_pattern"
+target="_blank" rel="noopener">
+Official GATE Question Paper Pattern
+</a>
+</li>
+
+<li>
+<a href="https://gate2027.iitm.ac.in/"
+target="_blank" rel="noopener">
+Official GATE 2027 Website
+</a>
+</li>
+</ul>
+
+<div class="info">
+<strong>For GATE 2028:</strong>
+When the official 2028 syllabus is released, compare it with this page
+and update any changed or newly added topics.
+</div>
+</section>
 
 </main>
 
 <footer>
-    <p>GATE 2028 | Data Science and AI Preparation</p>
-    <p>Learn • Practise • Revise • Achieve</p>
+GATE 2028 Preparation | Data Science and Artificial Intelligence
 </footer>
 
+<script>
+const checkboxes = document.querySelectorAll(
+  '#syllabus input[type="checkbox"]'
+);
+
+const storageKey = 'gate2028_da_syllabus_progress';
+
+function updateProgress(){
+  const total = checkboxes.length;
+  const completed = [...checkboxes].filter(box => box.checked).length;
+  const percent = total
+    ? Math.round((completed / total) * 100)
+    : 0;
+
+  document.getElementById('progressBar').value = percent;
+  document.getElementById('progressText').textContent =
+    `${completed} of ${total} topics completed (${percent}%)`;
+}
+
+function saveProgress(){
+  const values = [...checkboxes].map(box => box.checked);
+  localStorage.setItem(storageKey, JSON.stringify(values));
+  updateProgress();
+}
+
+function loadProgress(){
+  const saved = JSON.parse(
+    localStorage.getItem(storageKey) || '[]'
+  );
+
+  checkboxes.forEach((box, index) => {
+    box.checked = saved[index] || false;
+  });
+
+  updateProgress();
+}
+
+function resetProgress(){
+  if(confirm('Are you sure you want to reset all GATE DA checkboxes?')){
+    checkboxes.forEach(box => box.checked = false);
+    saveProgress();
+  }
+}
+
+checkboxes.forEach(box => {
+  box.addEventListener('change', saveProgress);
+});
+
+document.getElementById('searchBox').addEventListener('input', function(){
+  const query = this.value.toLowerCase().trim();
+
+  document.querySelectorAll('#syllabus .subject').forEach(subject => {
+    const text = subject.textContent.toLowerCase();
+    subject.style.display = text.includes(query) ? '' : 'none';
+  });
+});
+
+loadProgress();
+</script>
+
 </body>
-</html>
+    </html>
+
