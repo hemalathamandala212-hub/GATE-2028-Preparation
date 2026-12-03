@@ -1,128 +1,104 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GATE 2028 | Programming Centre</title>
+
+<title>Programming Learning Centre | GATE 2028</title>
 
 <style>
-* { box-sizing: border-box; margin: 0; padding: 0; }
+* {
+    box-sizing: border-box;
+}
 
 body {
+    margin: 0;
     font-family: Arial, sans-serif;
-    background: #f4f7fc;
+    background: #f3f6fc;
     color: #172554;
-    line-height: 1.6;
 }
 
 header {
-    background: #102a56;
+    background: #102b55;
     color: white;
-    padding: 24px 7%;
+    padding: 35px 15px;
+    text-align: center;
 }
 
 nav {
-    background: #193d70;
-    padding: 14px 7%;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 18px;
+    background: #173d70;
+    padding: 15px;
+    text-align: center;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-}
-
-nav a:hover { color: #93c5fd; }
-
-.hero {
-    background: linear-gradient(120deg,#102a56,#2563a6);
-    color: white;
-    padding: 50px 8%;
-}
-
-.hero h1 {
-    font-size: clamp(30px,5vw,42px);
-}
-
-.hero p {
-    color: #dbeafe;
-    margin-top: 12px;
-    max-width: 650px;
+    margin: 8px;
+    font-size: 14px;
 }
 
 .container {
     max-width: 1100px;
     margin: auto;
-    padding: 35px 20px;
+    padding: 20px;
+}
+
+.intro {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
 }
 
 .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 20px;
 }
 
 .card {
     background: white;
+    padding: 25px;
     border-radius: 12px;
-    padding: 23px;
-    box-shadow: 0 3px 15px rgba(20,40,80,.07);
+    box-shadow: 0 3px 12px #00000012;
 }
 
-.card h2 { color: #1d4ed8; margin-bottom: 10px; }
-.card p { color: #64748b; font-size: 14px; }
-
-.icon {
-    font-size: 35px;
-    margin-bottom: 12px;
-}
-
-.section { margin-bottom: 45px; }
-
-.section h2 {
-    margin-bottom: 20px;
+.card h2 {
+    color: #174a87;
 }
 
 .card ul {
-    padding-left: 20px;
-    margin-top: 15px;
+    line-height: 1.9;
 }
 
-.card li { margin: 8px 0; }
-
-.card a {
+.button {
     display: inline-block;
-    margin-top: 15px;
-    color: #1d4ed8;
-    font-weight: bold;
+    background: #174a87;
+    color: white;
     text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 7px;
+    margin-top: 12px;
 }
 
-.path {
+.button:hover {
+    background: #102b55;
+}
+
+.order {
     background: white;
-    padding: 22px;
+    padding: 25px;
     border-radius: 12px;
-    margin-top: 20px;
-}
-
-.path p {
-    margin: 10px 0;
-    color: #475569;
+    margin-top: 25px;
 }
 
 footer {
-    background: #102a56;
+    background: #102b55;
     color: white;
-    padding: 25px;
     text-align: center;
-}
-
-@media(max-width:600px) {
-    nav { gap: 12px; }
-    .container { padding: 25px 15px; }
+    padding: 20px;
+    margin-top: 35px;
 }
 </style>
 </head>
@@ -130,8 +106,9 @@ footer {
 <body>
 
 <header>
-    <h2>GATE 2028 Preparation Portal</h2>
-    <p>Programming Learning Centre</p>
+    <h1>Programming Learning Centre</h1>
+    <p>Learn Programming from Beginner to Advanced Level</p>
+    <p>GATE 2028 Preparation</p>
 </header>
 
 <nav>
@@ -143,113 +120,173 @@ footer {
     <a href="programming.html">Programming</a>
 </nav>
 
-<section class="hero">
-    <h1>Programming Learning Centre</h1>
+<div class="container">
+
+<section class="intro">
+    <h2>Welcome to Programming Learning Centre</h2>
+
     <p>
-        Build strong programming fundamentals.
-        Learn C, Python, Data Structures and Algorithms
-        step by step, from beginner to advanced concepts.
+        This section helps you learn programming from the
+        fundamentals to advanced concepts.
+    </p>
+
+    <p>
+        You will learn C, Python and Data Structures and
+        Algorithms (DSA) with explanations, examples,
+        programs and practice questions.
     </p>
 </section>
 
-<main class="container">
+<h2>Choose Your Learning Path</h2>
 
-<section class="section">
-    <h2>Choose Your Learning Track</h2>
+<div class="grid">
 
-    <div class="grid">
+    <!-- C PROGRAMMING -->
 
-        <div class="card">
-            <div class="icon">💻</div>
-            <h2>C Programming</h2>
-            <p>Build your programming foundation and understand how computers execute programs.</p>
-            <ul>
-                <li>Introduction to C</li>
-                <li>Variables and Data Types</li>
-                <li>Operators and Expressions</li>
-                <li>Conditions and Loops</li>
-                <li>Arrays and Strings</li>
-                <li>Functions and Recursion</li>
-                <li>Pointers and Structures</li>
-                <li>File Handling</li>
-            </ul>
-            <a href="c-programming.html">Open C Learning →</a>
-        </div>
+    <section class="card">
+        <h2>1. C Programming</h2>
 
-        <div class="card">
-            <div class="icon">🐍</div>
-            <h2>Python Programming</h2>
-            <p>Learn Python for programming, problem solving, data science and AI.</p>
-            <ul>
-                <li>Python Introduction</li>
-                <li>Variables and Data Types</li>
-                <li>Operators and Conditions</li>
-                <li>Loops and Functions</li>
-                <li>Lists, Tuples and Dictionaries</li>
-                <li>Strings and File Handling</li>
-                <li>Modules and Exceptions</li>
-                <li>Basic Object-Oriented Programming</li>
-            </ul>
-            <a href="python.html">Open Python Learning →</a>
-        </div>
+        <p>
+            Learn C programming from absolute beginner
+            level to advanced concepts.
+        </p>
 
-        <div class="card">
-            <div class="icon">🧩</div>
-            <h2>Data Structures and Algorithms</h2>
-            <p>Develop logical thinking and efficient problem-solving skills.</p>
-            <ul>
-                <li>Algorithm Fundamentals</li>
-                <li>Time and Space Complexity</li>
-                <li>Arrays and Linked Lists</li>
-                <li>Stacks and Queues</li>
-                <li>Trees and Binary Search Trees</li>
-                <li>Graphs</li>
-                <li>Searching and Sorting</li>
-                <li>Greedy and Dynamic Programming</li>
-            </ul>
-            <a href="dsa.html">Open DSA Learning →</a>
-        </div>
+        <h3>Topics</h3>
 
-    </div>
-</section>
+        <ul>
+            <li>Introduction to C</li>
+            <li>Variables and Data Types</li>
+            <li>Operators</li>
+            <li>Conditional Statements</li>
+            <li>Loops</li>
+            <li>Arrays and Strings</li>
+            <li>Functions and Recursion</li>
+            <li>Pointers</li>
+            <li>Structures and Unions</li>
+            <li>File Handling</li>
+        </ul>
 
-<section class="section">
+        <a href="c-programming.html" class="button">
+            Start Learning C
+        </a>
+    </section>
+
+
+    <!-- PYTHON PROGRAMMING -->
+
+    <section class="card">
+        <h2>2. Python Programming</h2>
+
+        <p>
+            Learn Python fundamentals, problem-solving
+            and programming applications.
+        </p>
+
+        <h3>Topics</h3>
+
+        <ul>
+            <li>Introduction to Python</li>
+            <li>Variables and Data Types</li>
+            <li>Operators</li>
+            <li>Conditional Statements</li>
+            <li>Loops</li>
+            <li>Lists and Tuples</li>
+            <li>Dictionaries and Sets</li>
+            <li>Functions</li>
+            <li>Object-Oriented Programming</li>
+            <li>File Handling</li>
+        </ul>
+
+        <a href="python.html" class="button">
+            Start Learning Python
+        </a>
+    </section>
+
+
+    <!-- DSA -->
+
+    <section class="card">
+        <h2>3. Data Structures and Algorithms</h2>
+
+        <p>
+            Learn data structures and algorithms
+            for GATE and coding problem-solving.
+        </p>
+
+        <h3>Topics</h3>
+
+        <ul>
+            <li>Introduction to DSA</li>
+            <li>Time and Space Complexity</li>
+            <li>Arrays and Strings</li>
+            <li>Linked Lists</li>
+            <li>Stacks and Queues</li>
+            <li>Trees and Binary Trees</li>
+            <li>Graphs</li>
+            <li>Searching and Sorting</li>
+            <li>Greedy Algorithms</li>
+            <li>Dynamic Programming</li>
+        </ul>
+
+        <a href="dsa.html" class="button">
+            Start Learning DSA
+        </a>
+    </section>
+
+</div>
+
+
+<!-- LEARNING ORDER -->
+
+<section class="order">
+
     <h2>Recommended Learning Order</h2>
 
-    <div class="path">
-        <p><strong>Stage 1:</strong> Learn C programming fundamentals.</p>
-        <p><strong>Stage 2:</strong> Learn Python fundamentals alongside regular coding practice.</p>
-        <p><strong>Stage 3:</strong> Understand basic data structures and algorithms.</p>
-        <p><strong>Stage 4:</strong> Practise problem-solving and complexity analysis.</p>
-        <p><strong>Stage 5:</strong> Solve GATE programming and DSA questions.</p>
-    </div>
+    <ol>
+        <li>Start with C Programming fundamentals.</li>
+        <li>Practise basic C programs regularly.</li>
+        <li>Learn Python programming.</li>
+        <li>Start Data Structures and Algorithms.</li>
+        <li>Practise coding problems.</li>
+        <li>Solve GATE programming questions.</li>
+    </ol>
+
 </section>
 
-<section class="section">
-    <h2>Learning Resources</h2>
-    <div class="grid">
-        <div class="card">
-            <h2>Concept Learning</h2>
-            <p>Understand definitions, syntax, concepts and examples.</p>
-        </div>
-        <div class="card">
-            <h2>Code Practice</h2>
-            <p>Write programs and solve beginner-to-advanced exercises.</p>
-        </div>
-        <div class="card">
-            <h2>GATE Practice</h2>
-            <p>Study programming concepts and solve previous-year questions.</p>
-        </div>
-    </div>
+
+<!-- GATE CONNECTION -->
+
+<section class="order">
+
+    <h2>Programming for GATE 2028</h2>
+
+    <p>
+        Programming concepts are important for GATE CS
+        and GATE DA preparation.
+    </p>
+
+    <ul>
+        <li>Understand programming fundamentals.</li>
+        <li>Practise code output questions.</li>
+        <li>Understand recursion and pointers.</li>
+        <li>Study data structures and algorithms.</li>
+        <li>Solve previous year questions.</li>
+    </ul>
+
+    <a href="cs.html" class="button">GATE CS</a>
+
+    <a href="da.html" class="button">GATE DA</a>
+
 </section>
 
-</main>
+</div>
 
 <footer>
-    <h3>GATE 2028 Preparation Portal</h3>
-    <p>Learn • Code • Practise • Improve</p>
+    <p>GATE 2028 Preparation Website</p>
+    <p>Programming Learning Centre</p>
 </footer>
 
 </body>
-  </html>
+</html>
+    
   
