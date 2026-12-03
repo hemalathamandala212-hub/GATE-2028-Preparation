@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learning Resources | GATE 2028</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f6fc;
+    color: #172554;
+}
+
+header {
+    background: #102b59;
+    color: white;
+    padding: 25px 7%;
+}
+
+nav {
+    background: #173b70;
+    padding: 14px 7%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+main {
+    max-width: 1050px;
+    margin: 30px auto;
+    padding: 0 18px;
+}
+
+.hero, .section {
+    background: white;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+}
+
+.hero {
+    background: #e4edff;
+}
+
+h1, h2 {
+    color: #173b70;
+}
+
+header h1 {
+    color: white;
+}
+
+.resource {
+    border: 1px solid #e1e8f3;
+    border-radius: 9px;
+    padding: 16px;
+    margin: 12px 0;
+}
+
+.resource h3 {
+    margin-top: 0;
+    color: #173b70;
+}
+
+.resource a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.resource a:hover {
+    text-decoration: underline;
+}
+
+.note {
+    background: #eef4ff;
+    padding: 14px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Learning Resources</h1>
+    <p>Books, Courses, Lectures and Practice Resources</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="cs.html">GATE CS</a>
+    <a href="da.html">GATE DA</a>
+    <a href="materials.html">Study Materials</a>
+    <a href="learning.html">Learning Centre</a>
+    <a href="programming.html">Programming Centre</a>
+    <a href="resources.html">Resources</a>
+    <a href="practice.html">Practice Centre</a>
+    <a href="pyqs.html">PYQs</a>
+    <a href="planner.html">Study Planner</a>
+    <a href="progress.html">Progress Tracker</a>
+</nav>
+
+<main>
+
+<section class="hero">
+    <h2>Welcome to the Resource Library</h2>
+    <p>
+        Find useful learning materials for GATE Computer Science (CS)
+        and Data Science and Artificial Intelligence (DA).
+    </p>
+    <p>
+        <b>Purpose:</b> Learn concepts, understand subjects,
+        practise problems and prepare systematically for GATE 2028.
+    </p>
+</section>
+
+<section class="section">
+    <h2>1. Programming Resources</h2>
+
+    <div class="resource">
+        <h3>Python Official Documentation</h3>
+        <p>Learn Python syntax, concepts, built-in functions and libraries.</p>
+        <a href="https://docs.python.org/3/" target="_blank">Open Python Documentation</a>
+    </div>
+
+    <div class="resource">
+        <h3>W3Schools Python Tutorial</h3>
+        <p>Beginner-friendly explanations and examples for Python.</p>
+        <a href="https://www.w3schools.com/python/" target="_blank">Learn Python</a>
+    </div>
+
+    <div class="resource">
+        <h3>Programiz</h3>
+        <p>Learn programming concepts with simple explanations and examples.</p>
+        <a href="https://www.programiz.com/" target="_blank">Visit Programiz</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>2. Data Structures and Algorithms</h2>
+
+    <div class="resource">
+        <h3>GeeksforGeeks</h3>
+        <p>Study data structures, algorithms, complexity and coding examples.</p>
+        <a href="https://www.geeksforgeeks.org/" target="_blank">Visit GeeksforGeeks</a>
+    </div>
+
+    <div class="resource">
+        <h3>VisuAlgo</h3>
+        <p>Understand data structures and algorithms through visual animations.</p>
+        <a href="https://visualgo.net/" target="_blank">Explore VisuAlgo</a>
+    </div>
+
+    <div class="resource">
+        <h3>HackerRank</h3>
+        <p>Practise programming problems and improve problem-solving skills.</p>
+        <a href="https://www.hackerrank.com/" target="_blank">Practise Coding</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>3. Free Courses and Video Lectures</h2>
+
+    <div class="resource">
+        <h3>NPTEL</h3>
+        <p>University-level courses in computer science, mathematics and engineering.</p>
+        <a href="https://nptel.ac.in/" target="_blank">Visit NPTEL</a>
+    </div>
+
+    <div class="resource">
+        <h3>SWAYAM</h3>
+        <p>Online courses from Indian educational institutions.</p>
+        <a href="https://swayam.gov.in/" target="_blank">Visit SWAYAM</a>
+    </div>
+
+    <div class="resource">
+        <h3>MIT OpenCourseWare</h3>
+        <p>Free course materials, lecture notes and learning resources.</p>
+        <a href="https://ocw.mit.edu/" target="_blank">Explore MIT OpenCourseWare</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>4. Mathematics Resources</h2>
+
+    <div class="resource">
+        <h3>Khan Academy</h3>
+        <p>Learn algebra, calculus, probability, statistics and other mathematics topics.</p>
+        <a href="https://www.khanacademy.org/math" target="_blank">Learn Mathematics</a>
+    </div>
+
+    <div class="resource">
+        <h3>3Blue1Brown</h3>
+        <p>Understand mathematical ideas through visual explanations.</p>
+        <a href="https://www.3blue1brown.com/" target="_blank">Explore Mathematics</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>5. AI and Data Science Resources</h2>
+
+    <div class="resource">
+        <h3>NumPy Documentation</h3>
+        <p>Learn numerical computing and array operations in Python.</p>
+        <a href="https://numpy.org/doc/" target="_blank">Open NumPy</a>
+    </div>
+
+    <div class="resource">
+        <h3>Pandas Documentation</h3>
+        <p>Learn data manipulation and analysis using Python.</p>
+        <a href="https://pandas.pydata.org/docs/" target="_blank">Open Pandas</a>
+    </div>
+
+    <div class="resource">
+        <h3>Scikit-learn Documentation</h3>
+        <p>Explore machine learning algorithms and practical examples.</p>
+        <a href="https://scikit-learn.org/stable/" target="_blank">Open Scikit-learn</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>6. GATE Preparation Resources</h2>
+
+    <div class="resource">
+        <h3>GATE Official Website</h3>
+        <p>Use the official GATE website for notifications, syllabus,
+        examination information and official updates.</p>
+        <a href="https://gate2026.iitg.ac.in/" target="_blank">Visit GATE Official Website</a>
+        <p><small>Check the relevant official GATE website for the 2028 examination when available.</small></p>
+    </div>
+
+    <div class="resource">
+        <h3>GATE Previous Year Questions</h3>
+        <p>Practise previous-year questions after completing the relevant concepts.</p>
+        <a href="https://gate2026.iitg.ac.in/" target="_blank">Check Official GATE Information</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>7. Recommended Study Method</h2>
+
+    <div class="note">
+        <p><b>Step 1:</b> Learn the concept from a textbook or lecture.</p>
+        <p><b>Step 2:</b> Prepare short notes.</p>
+        <p><b>Step 3:</b> Solve basic practice questions.</p>
+        <p><b>Step 4:</b> Solve GATE previous-year questions.</p>
+        <p><b>Step 5:</b> Revise and take topic-wise tests.</p>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    GATE 2028 Preparation | Learning Resources
+</footer>
+
+</body>
+</html>
