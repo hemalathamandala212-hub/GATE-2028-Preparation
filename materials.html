@@ -1,135 +1,190 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GATE 2028 | Study Materials</title>
+<title>Study Materials | GATE 2028</title>
 
 <style>
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+:root{
+  --navy:#102747;
+  --blue:#1d4e89;
+  --light:#f3f6fb;
+  --white:#fff;
+  --text:#243247;
+  --muted:#64748b;
+  --border:#dce4ef;
+  --green:#16845b;
 }
-body {
-    font-family: Arial, sans-serif;
-    background: #f4f7fc;
-    color: #172554;
-    line-height: 1.6;
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--light);
+  color:var(--text);
+  line-height:1.65;
 }
-header {
-    background: #102a56;
-    color: white;
-    padding: 25px 7%;
+header{
+  background:var(--navy);
+  color:white;
+  padding:27px 18px;
+  text-align:center;
 }
-nav {
-    background: #193d70;
-    padding: 14px 7%;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
+header h1{margin:0 0 7px;font-size:29px}
+header p{margin:0;color:#dce8f7}
+nav{
+  background:white;
+  padding:12px;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:9px;
+  border-bottom:1px solid var(--border);
 }
-nav a {
-    color: white;
-    text-decoration: none;
+nav a{
+  color:var(--navy);
+  text-decoration:none;
+  font-size:13px;
+  font-weight:bold;
+  padding:7px 10px;
+  border-radius:6px;
 }
-nav a:hover { color: #93c5fd; }
-
-.hero {
-    background: linear-gradient(120deg,#102a56,#2563a6);
-    color: white;
-    padding: 45px 8%;
+nav a:hover{background:#eaf1fa}
+.container{max-width:1100px;margin:auto;padding:20px 15px}
+.panel,.material-card{
+  background:white;
+  border:1px solid var(--border);
+  border-radius:11px;
+  padding:18px;
+  margin-bottom:16px;
 }
-.hero h1 {
-    font-size: clamp(28px,5vw,42px);
+h2{color:var(--navy);margin-top:0}
+h3{color:var(--blue)}
+h4{color:var(--navy);margin-bottom:5px}
+.intro{
+  background:#eaf2fc;
+  border-left:4px solid var(--blue);
+  padding:13px 15px;
+  border-radius:5px;
+  margin:14px 0;
 }
-.hero p {
-    margin-top: 12px;
-    color: #dbeafe;
+.search-area{
+  display:grid;
+  grid-template-columns:2fr 1fr;
+  gap:10px;
 }
-.container {
-    max-width: 1150px;
-    margin: auto;
-    padding: 35px 20px;
+input[type="search"],select{
+  width:100%;
+  padding:12px;
+  border:1px solid var(--border);
+  border-radius:8px;
+  font-size:15px;
+  background:white;
 }
-.search {
-    width: 100%;
-    padding: 14px;
-    border: 1px solid #cbd5e1;
-    border-radius: 8px;
-    margin: 20px 0;
-    font-size: 16px;
+.material-card{padding:0;overflow:hidden}
+.material-card details{padding:0}
+.material-card summary{
+  cursor:pointer;
+  list-style:none;
+  padding:16px 18px;
+  color:var(--navy);
+  font-weight:bold;
 }
-.filters {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-bottom: 25px;
+.material-card summary::-webkit-details-marker{display:none}
+.material-card summary:after{
+  content:"+";
+  float:right;
+  color:var(--blue);
+  font-size:20px;
 }
-.filters button {
-    padding: 10px 20px;
-    border: 1px solid #cbd5e1;
-    border-radius: 25px;
-    background: white;
-    cursor: pointer;
+.material-card details[open] summary:after{content:"−"}
+.note-content{padding:0 18px 18px}
+.tag{
+  display:inline-block;
+  font-size:11px;
+  font-weight:bold;
+  background:#eaf2fc;
+  color:var(--blue);
+  padding:3px 8px;
+  border-radius:20px;
+  margin:0 5px 8px 0;
 }
-.filters button.active {
-    background: #1d4ed8;
-    color: white;
+.formula{
+  background:#f1f5f9;
+  border-left:3px solid var(--blue);
+  padding:12px;
+  border-radius:5px;
+  font-family:Georgia,serif;
+  overflow-x:auto;
 }
-.grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
-    gap: 20px;
+.diagram{
+  background:#f8fafc;
+  border:1px solid var(--border);
+  padding:12px;
+  border-radius:7px;
+  overflow-x:auto;
+  white-space:pre;
+  font-family:monospace;
+  font-size:13px;
+  line-height:1.5;
 }
-.card {
-    background: white;
-    padding: 22px;
-    border-radius: 12px;
-    box-shadow: 0 3px 14px rgba(20,40,80,.07);
+.example{
+  background:#f0fdf4;
+  border-left:3px solid var(--green);
+  padding:12px;
+  border-radius:5px;
+  margin:12px 0;
 }
-.card h3 {
-    color: #1d4ed8;
-    margin-bottom: 10px;
+.revision{
+  display:block;
+  margin-top:14px;
+  padding-top:10px;
+  border-top:1px solid var(--border);
+  font-size:13px;
+  color:var(--muted);
 }
-.card p {
-    color: #64748b;
-    font-size: 14px;
+.revision input{accent-color:var(--green)}
+.small{font-size:13px;color:var(--muted)}
+.resource-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:13px;
 }
-.card a {
-    display: inline-block;
-    margin-top: 13px;
-    color: #1d4ed8;
-    text-decoration: none;
-    font-weight: bold;
+.resource-card{
+  background:white;
+  border:1px solid var(--border);
+  border-radius:9px;
+  padding:15px;
 }
-.section {
-    margin-bottom: 45px;
+.resource-card h3{margin-top:0}
+.button-link{
+  display:inline-block;
+  background:var(--navy);
+  color:white;
+  padding:8px 12px;
+  border-radius:6px;
+  text-decoration:none;
+  font-size:13px;
 }
-.section h2 {
-    margin-bottom: 20px;
+.empty{
+  display:none;
+  text-align:center;
+  color:var(--muted);
+  padding:20px;
 }
-.tag {
-    display: inline-block;
-    background: #dbeafe;
-    color: #1e40af;
-    padding: 4px 10px;
-    border-radius: 20px;
-    font-size: 12px;
-    margin-bottom: 10px;
+footer{
+  background:var(--navy);
+  color:#dce8f7;
+  text-align:center;
+  padding:18px;
+  margin-top:25px;
+  font-size:13px;
 }
-footer {
-    background: #102a56;
-    color: white;
-    text-align: center;
-    padding: 25px;
-}
-.card[hidden] { display: none; }
-
-@media(max-width:600px) {
-    nav { gap: 12px; }
-    .container { padding: 25px 15px; }
+@media(max-width:650px){
+  header h1{font-size:24px}
+  .container{padding:13px 10px}
+  .search-area{grid-template-columns:1fr}
+  .panel{padding:14px}
 }
 </style>
 </head>
@@ -137,224 +192,659 @@ footer {
 <body>
 
 <header>
-    <h2>GATE 2028 Preparation Portal</h2>
-    <p>Subject-wise Learning Resources</p>
+  <h1>GATE 2028 Study Materials</h1>
+  <p>Topic-wise Notes | Concepts | Formulas | Diagrams | Solved Examples</p>
 </header>
 
 <nav>
-    <a href="index.html">Home</a>
-    <a href="cs.html">GATE CS</a>
-    <a href="da.html">GATE DA</a>
-    <a href="planner.html">Study Planner</a>
-    <a href="materials.html">Study Materials</a>
+  <a href="index.html">Home</a>
+  <a href="cs.html">GATE CS</a>
+  <a href="da.html">GATE DA</a>
+  <a href="materials.html">Study Materials</a>
+  <a href="learning.html">Learning Centre</a>
+  <a href="programming.html">Programming Centre</a>
+  <a href="resources.html">Resources</a>
+  <a href="practice.html">Practice Centre</a>
+  <a href="pyqs.html">PYQs</a>
+  <a href="planner.html">Study Planner</a>
+  <a href="progress.html">Progress Tracker</a>
 </nav>
-
-<section class="hero">
-    <h1>GATE 2028 Study Materials</h1>
-    <p>
-        Learn every subject systematically.
-        Understand concepts, prepare notes, practise questions
-        and strengthen your fundamentals.
-    </p>
-</section>
 
 <main class="container">
 
-<input
-    type="text"
-    id="search"
-    class="search"
-    placeholder="Search subjects..."
-    aria-label="Search subjects"
->
+<section class="panel">
+  <h2>Welcome to Study Materials</h2>
+  <p>
+    This is your central study library for GATE Computer Science
+    and GATE Data Science and Artificial Intelligence.
+  </p>
 
-<div class="filters">
-    <button class="active" data-filter="all">All Subjects</button>
-    <button data-filter="cs">GATE CS</button>
-    <button data-filter="da">GATE DA</button>
+  <div class="intro">
+    <strong>How to use this section:</strong>
+    Choose a subject, open a topic, understand its explanation,
+    study the formulas and diagrams, and solve the example.
+    Mark the topic as revised after studying it.
+  </div>
+
+  <p class="small">
+    This library is a growing collection. The sample notes below
+    demonstrate the format; additional topic notes will be added
+    subject by subject.
+  </p>
+</section>
+
+<section class="panel">
+  <h2>Find Study Materials</h2>
+
+  <div class="search-area">
+    <input type="search" id="searchBox"
+      placeholder="Search a topic, concept or formula...">
+
+    <select id="subjectFilter">
+      <option value="all">All Subjects</option>
+      <option value="maths">Engineering Mathematics</option>
+      <option value="probability">Probability and Statistics</option>
+      <option value="programming">Programming</option>
+      <option value="dsa">Data Structures</option>
+      <option value="algorithms">Algorithms</option>
+      <option value="dbms">Database Management</option>
+      <option value="os">Operating Systems</option>
+      <option value="networks">Computer Networks</option>
+      <option value="ml">Machine Learning</option>
+      <option value="ai">Artificial Intelligence</option>
+    </select>
+  </div>
+
+  <p class="small">
+    Search by topic name or filter by subject.
+  </p>
+</section>
+
+<section id="materials">
+
+<h2>Study Notes Library</h2>
+
+<!-- ENGINEERING MATHEMATICS -->
+
+<div class="material-card" data-subject="maths">
+<details>
+<summary>Engineering Mathematics — Matrices and Linear Equations</summary>
+<div class="note-content">
+
+<span class="tag">GATE CS</span>
+<span class="tag">GATE DA</span>
+<span class="tag">Linear Algebra</span>
+
+<h3>1. What is a Matrix?</h3>
+<p>
+A matrix is a rectangular arrangement of numbers or elements
+in rows and columns. Matrices are used to represent linear
+equations, transformations and data.
+</p>
+
+<h4>Example</h4>
+<div class="formula">
+A = [ 1  2 ]<br>
+    [ 3  4 ]
 </div>
 
-<section class="section">
-    <h2>GATE Computer Science</h2>
+<p>
+This is a 2 × 2 matrix because it has two rows and two columns.
+</p>
 
-    <div class="grid">
+<h3>2. Important Matrix Concepts</h3>
+<ul>
+<li><strong>Square matrix:</strong> Number of rows equals number of columns.</li>
+<li><strong>Identity matrix:</strong> Diagonal elements are 1 and other elements are 0.</li>
+<li><strong>Zero matrix:</strong> All elements are zero.</li>
+<li><strong>Transpose:</strong> Rows become columns and columns become rows.</li>
+<li><strong>Determinant:</strong> A scalar value associated with a square matrix.</li>
+<li><strong>Inverse:</strong> A matrix which gives the identity matrix when multiplied by the original matrix.</li>
+</ul>
 
-        <div class="card" data-type="cs">
-            <span class="tag">Mathematics</span>
-            <h3>Engineering Mathematics</h3>
-            <p>Discrete Mathematics, Linear Algebra, Calculus, Probability and Statistics.</p>
-            <a href="cs.html">Explore CS →</a>
-        </div>
+<h3>3. Important Formulas</h3>
+<div class="formula">
+For a 2 × 2 matrix:<br><br>
+A = [ a  b ]<br>
+    [ c  d ]<br><br>
+det(A) = ad − bc<br><br>
+A inverse = (1 / (ad − bc))<br>
+           [  d  -b ]<br>
+           [ -c   a ]<br><br>
+Condition: ad − bc ≠ 0
+</div>
 
-        <div class="card" data-type="cs">
-            <span class="tag">Programming</span>
-            <h3>Programming and Data Structures</h3>
-            <p>C programming, recursion, arrays, stacks, queues, trees and graphs.</p>
-            <a href="cs.html">Explore CS →</a>
-        </div>
+<h3>4. Solved Example</h3>
+<div class="example">
+<strong>Question:</strong> Find the determinant of the matrix.
 
-        <div class="card" data-type="cs">
-            <span class="tag">Algorithms</span>
-            <h3>Algorithms</h3>
-            <p>Searching, sorting, graph algorithms, greedy and dynamic programming.</p>
-            <a href="cs.html">Explore CS →</a>
-        </div>
+<div class="formula">
+A = [ 2  3 ]<br>
+    [ 1  4 ]
+</div>
 
-        <div class="card" data-type="cs">
-            <span class="tag">Core Subject</span>
-            <h3>Digital Logic</h3>
-            <p>Boolean algebra, logic gates, combinational and sequential circuits.</p>
-            <a href="cs.html">Explore CS →</a>
-        </div>
+<strong>Solution:</strong><br>
+det(A) = (2 × 4) − (3 × 1)<br>
+= 8 − 3<br>
+= <strong>5</strong>
 
-        <div class="card" data-type="cs">
-            <span class="tag">Core Subject</span>
-            <h3>Computer Organization and Architecture</h3>
-            <p>Processor organization, memory, instructions and computer arithmetic.</p>
-            <a href="cs.html">Explore CS →</a>
-        </div>
+Therefore, the determinant is 5.
+</div>
 
-        <div class="card" data-type="cs">
-            <span class="tag">Core Subject</span>
-            <h3>Operating Systems</h3>
-            <p>Processes, threads, scheduling, synchronization and memory management.</p>
-            <a href="cs.html">Explore CS →</a>
-        </div>
+<h3>5. Visual Understanding</h3>
+<div class="diagram">
+        MATRIX
+           |
+     -------------
+     |           |
+   Rows       Columns
+     |           |
+     -----+-----
+          |
+     Matrix order
+       m × n
+</div>
 
-        <div class="card" data-type="cs">
-            <span class="tag">Core Subject</span>
-            <h3>Database Management Systems</h3>
-            <p>ER models, relational algebra, SQL, normalization and transactions.</p>
-            <a href="cs.html">Explore CS →</a>
-        </div>
+<p><strong>Revision points:</strong></p>
+<ul>
+<li>Remember the determinant formula for a 2 × 2 matrix.</li>
+<li>A square matrix has equal rows and columns.</li>
+<li>An inverse exists only when the determinant is non-zero.</li>
+</ul>
 
-        <div class="card" data-type="cs">
-            <span class="tag">Core Subject</span>
-            <h3>Computer Networks</h3>
-            <p>Network layers, protocols, addressing and data communication.</p>
-            <a href="cs.html">Explore CS →</a>
-        </div>
+<label class="revision">
+<input type="checkbox" class="revised" data-id="matrix">
+Mark this topic as revised
+</label>
 
-        <div class="card" data-type="cs">
-            <span class="tag">Theory</span>
-            <h3>Theory of Computation</h3>
-            <p>Automata, regular languages, grammars and computability.</p>
-            <a href="cs.html">Explore CS →</a>
-        </div>
+</div>
+</details>
+</div>
 
-        <div class="card" data-type="cs">
-            <span class="tag">Theory</span>
-            <h3>Compiler Design</h3>
-            <p>Lexical analysis, parsing, syntax trees and code generation.</p>
-            <a href="cs.html">Explore CS →</a>
-        </div>
+<!-- PROBABILITY -->
 
-    </div>
-</section>
+<div class="material-card" data-subject="probability">
+<details>
+<summary>Probability and Statistics — Basic Probability</summary>
+<div class="note-content">
 
-<section class="section">
-    <h2>GATE Data Science and Artificial Intelligence</h2>
+<span class="tag">GATE DA</span>
+<span class="tag">Engineering Mathematics</span>
 
-    <div class="grid">
+<h3>1. What is Probability?</h3>
+<p>
+Probability is a mathematical measure of how likely an event
+is to occur. Its value lies between 0 and 1.
+</p>
 
-        <div class="card" data-type="da">
-            <span class="tag">Mathematics</span>
-            <h3>Probability and Statistics</h3>
-            <p>Probability, random variables, distributions and statistical inference.</p>
-            <a href="da.html">Explore DA →</a>
-        </div>
+<ul>
+<li>0 means an impossible event.</li>
+<li>1 means a certain event.</li>
+<li>A value between 0 and 1 represents the likelihood of an event.</li>
+</ul>
 
-        <div class="card" data-type="da">
-            <span class="tag">Mathematics</span>
-            <h3>Linear Algebra</h3>
-            <p>Matrices, vectors, determinants, eigenvalues and vector spaces.</p>
-            <a href="da.html">Explore DA →</a>
-        </div>
+<h3>2. Basic Formula</h3>
+<div class="formula">
+P(A) = Number of favourable outcomes<br>
+       -------------------------------<br>
+       Total number of equally likely outcomes
+</div>
 
-        <div class="card" data-type="da">
-            <span class="tag">Mathematics</span>
-            <h3>Calculus and Optimization</h3>
-            <p>Derivatives, gradients, optimization and numerical methods.</p>
-            <a href="da.html">Explore DA →</a>
-        </div>
+<h3>3. Important Concepts</h3>
+<ul>
+<li><strong>Experiment:</strong> An action that produces an outcome.</li>
+<li><strong>Sample space:</strong> Set of all possible outcomes.</li>
+<li><strong>Event:</strong> A subset of the sample space.</li>
+<li><strong>Complement:</strong> Outcomes where the event does not occur.</li>
+<li><strong>Independent events:</strong> Occurrence of one does not change the probability of the other.</li>
+</ul>
 
-        <div class="card" data-type="da">
-            <span class="tag">Programming</span>
-            <h3>Programming in Python</h3>
-            <p>Python fundamentals, functions, data handling and problem solving.</p>
-            <a href="da.html">Explore DA →</a>
-        </div>
+<h3>4. Important Formulas</h3>
+<div class="formula">
+P(A') = 1 − P(A)<br><br>
+P(A or B) = P(A) + P(B) − P(A and B)<br><br>
+For independent events:<br>
+P(A and B) = P(A) × P(B)
+</div>
 
-        <div class="card" data-type="da">
-            <span class="tag">Algorithms</span>
-            <h3>Data Structures and Algorithms</h3>
-            <p>Arrays, trees, graphs, searching, sorting and algorithm analysis.</p>
-            <a href="da.html">Explore DA →</a>
-        </div>
+<h3>5. Solved Example</h3>
+<div class="example">
+<strong>Question:</strong> A fair six-sided die is rolled once.
+What is the probability of getting an even number?
 
-        <div class="card" data-type="da">
-            <span class="tag">Database</span>
-            <h3>Database Management</h3>
-            <p>Database models, relational algebra and SQL concepts.</p>
-            <a href="da.html">Explore DA →</a>
-        </div>
+<strong>Solution:</strong><br>
+Sample space = {1, 2, 3, 4, 5, 6}<br>
+Even outcomes = {2, 4, 6}<br><br>
+Favourable outcomes = 3<br>
+Total outcomes = 6<br><br>
+P(even) = 3/6 = <strong>1/2</strong>
+</div>
 
-        <div class="card" data-type="da">
-            <span class="tag">Artificial Intelligence</span>
-            <h3>Artificial Intelligence</h3>
-            <p>Search, logic, reasoning and knowledge representation.</p>
-            <a href="da.html">Explore DA →</a>
-        </div>
+<h3>6. Visual Understanding</h3>
+<div class="diagram">
+       SAMPLE SPACE
+    {1, 2, 3, 4, 5, 6}
+              |
+       Even outcomes
+         {2, 4, 6}
+              |
+       Probability = 3/6
+</div>
 
-        <div class="card" data-type="da">
-            <span class="tag">Machine Learning</span>
-            <h3>Machine Learning</h3>
-            <p>Regression, classification, clustering and model evaluation.</p>
-            <a href="da.html">Explore DA →</a>
-        </div>
+<label class="revision">
+<input type="checkbox" class="revised" data-id="probability">
+Mark this topic as revised
+</label>
 
-    </div>
-</section>
+</div>
+</details>
+</div>
 
-</main>
+<!-- PROGRAMMING -->
 
-<footer>
-    <h3>GATE 2028 Preparation Portal</h3>
-    <p>Learn • Practise • Revise • Achieve</p>
-</footer>
+<div class="material-card" data-subject="programming">
+<details>
+<summary>Programming — Variables, Data Types and Operators</summary>
+<div class="note-content">
 
-<script>
-const buttons = document.querySelectorAll("[data-filter]");
-const cards = document.querySelectorAll(".card[data-type]");
-const search = document.getElementById("search");
+<span class="tag">GATE CS</span>
+<span class="tag">GATE DA</span>
+<span class="tag">Programming Basics</span>
 
-let selected = "all";
+<h3>1. What is a Variable?</h3>
+<p>
+A variable is a named storage location used by a program
+to hold a value. The value can be used or changed during
+program execution.
+</p>
 
-function filterSubjects() {
-    const query = search.value.toLowerCase();
+<h3>2. Data Types</h3>
+<p>
+A data type describes the kind of value a variable can store.
+</p>
 
-    cards.forEach(card => {
-        const matchesType =
-            selected === "all" || card.dataset.type === selected;
+<ul>
+<li><strong>Integer:</strong> Whole numbers, such as 10 and -5.</li>
+<li><strong>Float:</strong> Decimal numbers, such as 3.14.</li>
+<li><strong>Character:</strong> A single character, such as 'A'.</li>
+<li><strong>String:</strong> A sequence of characters.</li>
+<li><strong>Boolean:</strong> True or false values.</li>
+</ul>
 
-        const matchesSearch =
-            card.textContent.toLowerCase().includes(query);
+<h3>3. Operators</h3>
+<ul>
+<li>Arithmetic: +, -, *, /, %</li>
+<li>Relational: ==, !=, greater than, less than</li>
+<li>Logical: AND, OR, NOT</li>
+<li>Assignment: =, +=, -=</li>
+</ul>
 
-        card.hidden = !(matchesType && matchesSearch);
-    });
-}
+<h3>4. Example in Python</h3>
+<div class="formula">
+a = 10<br>
+b = 5<br>
+result = a + b<br>
+print(result)<br><br>
+Output: 15
+</div>
 
-buttons.forEach(button => {
-    button.addEventListener("click", () => {
-        buttons.forEach(b => b.classList.remove("active"));
-        button.classList.add("active");
-        selected = button.dataset.filter;
-        filterSubjects();
-    });
-});
+<h3>5. How a Program Works</h3>
+<div class="diagram">
+      Input
+        |
+        v
+   Processing
+        |
+        v
+      Output
+</div>
 
-search.addEventListener("input", filterSubjects);
-</script>
+<p>
+A program receives input, processes it using instructions,
+and produces output.
+</p>
 
-</body>
-</html>
+<div class="example">
+<strong>Question:</strong> If a = 10 and b = 5, what is the
+value of a × b + 2?
+
+<strong>Solution:</strong><br>
+10 × 5 + 2 = 50 + 2 = <strong>52</strong>
+</div>
+
+<label class="revision">
+<input type="checkbox" class="revised" data-id="variables">
+Mark this topic as revised
+</label>
+
+</div>
+</details>
+</div>
+
+<!-- DATA STRUCTURES -->
+
+<div class="material-card" data-subject="dsa">
+<details>
+<summary>Data Structures — Stack</summary>
+<div class="note-content">
+
+<span class="tag">GATE CS</span>
+<span class="tag">GATE DA</span>
+
+<h3>1. What is a Stack?</h3>
+<p>
+A stack is a linear data structure that follows the
+<strong>Last In, First Out (LIFO)</strong> principle.
+The last element inserted is the first element removed.
+</p>
+
+<h3>2. Main Operations</h3>
+<ul>
+<li><strong>Push:</strong> Insert an element into the stack.</li>
+<li><strong>Pop:</strong> Remove the top element.</li>
+<li><strong>Peek/Top:</strong> View the top element without removing it.</li>
+<li><strong>isEmpty:</strong> Check whether the stack is empty.</li>
+</ul>
+
+<h3>3. Stack Diagram</h3>
+<div class="diagram">
+       TOP
+     +-----+
+     |  30 |
+     +-----+
+     |  20 |
+     +-----+
+     |  10 |
+     +-----+
+       BASE
+
+  Insert: PUSH
+  Remove: POP
+</div>
+
+<h3>4. Time Complexity</h3>
+<div class="formula">
+Push: O(1)<br>
+Pop: O(1)<br>
+Peek: O(1)
+</div>
+
+<h3>5. Solved Example</h3>
+<div class="example">
+<strong>Question:</strong> Perform the following operations:
+
+Push(10), Push(20), Push(30), Pop()
+
+<strong>Solution:</strong><br>
+After Push(10): [10]<br>
+After Push(20): [10, 20]<br>
+After Push(30): [10, 20, 30]<br>
+After Pop(): [10, 20]<br><br>
+The removed element is <strong>30</strong>.
+</div>
+
+<h3>6. Applications</h3>
+<ul>
+<li>Function calls and recursion</li>
+<li>Expression evaluation</li>
+<li>Parentheses matching</li>
+<li>Undo operations</li>
+<li>Depth-first search</li>
+</ul>
+
+<label class="revision">
+<input type="checkbox" class="revised" data-id="stack">
+Mark this topic as revised
+</label>
+
+</div>
+</details>
+</div>
+
+<!-- ALGORITHMS -->
+
+<div class="material-card" data-subject="algorithms">
+<details>
+<summary>Algorithms — Time Complexity and Big O</summary>
+<div class="note-content">
+
+<span class="tag">GATE CS</span>
+<span class="tag">GATE DA</span>
+
+<h3>1. What is an Algorithm?</h3>
+<p>
+An algorithm is a finite sequence of well-defined steps
+used to solve a problem.
+</p>
+
+<h3>2. What is Time Complexity?</h3>
+<p>
+Time complexity describes how the running time of an
+algorithm grows as the input size increases.
+</p>
+
+<h3>3. Common Complexity Classes</h3>
+<div class="formula">
+O(1)       Constant time<br>
+O(log n)   Logarithmic time<br>
+O(n)       Linear time<br>
+O(n log n) Linearithmic time<br>
+O(n²)      Quadratic time<br>
+O(2ⁿ)      Exponential time
+</div>
+
+<h3>4. Example</h3>
+<div class="example">
+<strong>Question:</strong> Consider a loop that executes
+once for every element in an array of size n.
+
+<div class="formula">
+for i = 0 to n-1:<br>
+&nbsp;&nbsp;print(i)
+</div>
+
+<strong>Explanation:</strong><br>
+The loop executes n times. Each iteration performs
+constant work.
+
+Therefore, time complexity = <strong>O(n)</strong>.
+</div>
+
+<h3>5. Visual Understanding</h3>
+<div class="diagram">
+Input size increases
+        |
+        v
+Operations increase
+        |
+        v
+Running time increases
+</div>
+
+<p>
+Remember: Big O describes an asymptotic upper bound.
+It helps compare algorithm growth rates for large inputs.
+</p>
+
+<label class="revision">
+<input type="checkbox" class="revised" data-id="complexity">
+Mark this topic as revised
+</label>
+
+</div>
+</details>
+</div>
+
+<!-- DATABASE -->
+
+<div class="material-card" data-subject="dbms">
+<details>
+<summary>Database Management — Relational Model and SQL</summary>
+<div class="note-content">
+
+<span class="tag">GATE CS</span>
+
+<h3>1. What is a Database?</h3>
+<p>
+A database is an organized collection of related data
+that can be stored, accessed and managed.
+</p>
+
+<h3>2. Relational Model</h3>
+<p>
+In the relational model, data is organized into tables.
+A table consists of rows and columns.
+</p>
+
+<ul>
+<li><strong>Relation:</strong> A table.</li>
+<li><strong>Tuple:</strong> A row in a table.</li>
+<li><strong>Attribute:</strong> A column in a table.</li>
+<li><strong>Primary key:</strong> Uniquely identifies a row.</li>
+<li><strong>Foreign key:</strong> Refers to a key in another or the same table.</li>
+</ul>
+
+<h3>3. Example Table</h3>
+<div class="diagram">
+STUDENT
++----+--------+------+
+| ID | Name   | Age  |
++----+--------+------+
+|  1 | Ravi   |  20  |
+|  2 | Sita   |  21  |
+|  3 | Arun   |  19  |
++----+--------+------+
+</div>
+
+<h3>4. Basic SQL Example</h3>
+<div class="formula">
+SELECT Name<br>
+FROM STUDENT<br>
+WHERE Age &gt; 19;
+</div>
+
+<strong>Explanation:</strong>
+<p>
+SELECT chooses the column, FROM identifies the table,
+and WHERE filters rows according to a condition.
+</p>
+
+<div class="example">
+<strong>Question:</strong> How many students in the example
+table have Age greater than 19?
+
+<strong>Solution:</strong><br>
+Ravi (20) and Sita (21) satisfy the condition.<br>
+Answer: <strong>2 students</strong>.
+</div>
+
+<label class="revision">
+<input type="checkbox" class="revised" data-id="relational">
+Mark this topic as revised
+</label>
+
+</div>
+</details>
+</div>
+
+<!-- OPERATING SYSTEMS -->
+
+<div class="material-card" data-subject="os">
+<details>
+<summary>Operating Systems — CPU Scheduling</summary>
+<div class="note-content">
+
+<span class="tag">GATE CS</span>
+
+<h3>1. What is CPU Scheduling?</h3>
+<p>
+CPU scheduling is the operating system activity of selecting
+a process from the ready queue and allocating the CPU to it.
+</p>
+
+<h3>2. Important Terms</h3>
+<ul>
+<li><strong>Arrival time:</strong> Time when a process enters the ready queue.</li>
+<li><strong>Burst time:</strong> CPU time required by a process.</li>
+<li><strong>Completion time:</strong> Time when a process finishes.</li>
+<li><strong>Turnaround time:</strong> Total time from arrival to completion.</li>
+<li><strong>Waiting time:</strong> Time spent waiting in the ready queue.</li>
+</ul>
+
+<h3>3. Important Formulas</h3>
+<div class="formula">
+Turnaround Time = Completion Time − Arrival Time<br><br>
+Waiting Time = Turnaround Time − Burst Time
+</div>
+
+<h3>4. Common Scheduling Algorithms</h3>
+<ul>
+<li>First Come First Served (FCFS)</li>
+<li>Shortest Job First (SJF)</li>
+<li>Priority Scheduling</li>
+<li>Round Robin (RR)</li>
+</ul>
+
+<h3>5. Solved Example</h3>
+<div class="example">
+<strong>Question:</strong> A process arrives at time 2,
+finishes at time 10, and requires 5 units of CPU burst time.
+Find turnaround time and waiting time.
+
+<strong>Solution:</strong><br>
+Turnaround time = 10 − 2 = 8<br>
+Waiting time = 8 − 5 = 3<br><br>
+<strong>Answer:</strong> Turnaround time = 8 units;
+waiting time = 3 units.
+</div>
+
+<label class="revision">
+<input type="checkbox" class="revised" data-id="scheduling">
+Mark this topic as revised
+</label>
+
+</div>
+</details>
+</div>
+
+<!-- NETWORKS -->
+
+<div class="material-card" data-subject="networks">
+<details>
+<summary>Computer Networks — OSI Model</summary>
+<div class="note-content">
+
+<span class="tag">GATE CS</span>
+
+<h3>1. What is the OSI Model?</h3>
+<p>
+The Open Systems Interconnection (OSI) model is a
+seven-layer conceptual framework used to understand
+network communication.
+</p>
+
+<h3>2. Seven Layers</h3>
+<div class="diagram">
++----------------------+
+| 7. Application       |
++----------------------+
+| 6. Presentation      |
++----------------------+
+| 5. Session           |
++----------------------+
+| 4. Transport         |
++----------------------+
+| 3. Network           |
++----------------------+
+| 2. Data Link         |
++----------------------+
+| 1. Physical          |
++----------------------+
+</div>
+
+<h3>3. Main Responsibilities</h3>
+<ul>
+<li><strong>Application:</strong> Network services for applications.</li>
+<li><strong>Presentation:</strong> Data representation and translation.</li>
+<li><strong>Session:</strong> Session management.</li>
+<li><strong>
