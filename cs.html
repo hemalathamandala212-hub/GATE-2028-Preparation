@@ -1,88 +1,613 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GATE CS | Preparation</title>
+<title>GATE CS | GATE 2028 Preparation</title>
+
 <style>
-* { box-sizing: border-box; }
+:root {
+    --navy: #102747;
+    --blue: #1d4e89;
+    --light-blue: #eaf2fb;
+    --white: #ffffff;
+    --background: #f4f7fb;
+    --text: #243247;
+    --muted: #65758b;
+    --border: #dce4ee;
+    --green: #16845b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
-    background: #f3f6fc;
-    color: #17243c;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
 }
+
 header {
-    background: #10264a;
+    background: var(--navy);
     color: white;
-    padding: 22px 7%;
+    padding: 28px 6%;
 }
-main { padding: 35px 7%; }
-h1, h2 { color: #17477f; }
-header h1 { color: white; }
-.card {
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+header p {
+    margin: 8px 0 0;
+    color: #d9e5f5;
+}
+
+nav {
     background: white;
-    padding: 20px;
-    margin: 15px 0;
-    border-radius: 10px;
-    border: 1px solid #e1e8f2;
+    padding: 13px 5%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+    border-bottom: 1px solid var(--border);
 }
-p { line-height: 1.7; color: #52627a; }
-a { color: #2465b5; text-decoration: none; }
+
+nav a {
+    color: var(--navy);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--blue);
+    text-decoration: underline;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 28px auto;
+}
+
+.hero {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    margin-bottom: 22px;
+}
+
+.hero h2 {
+    color: var(--navy);
+    margin-top: 0;
+}
+
+.notice {
+    background: var(--light-blue);
+    border-left: 4px solid var(--blue);
+    padding: 13px 16px;
+    border-radius: 6px;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 22px 0;
+}
+
+.stat-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px;
+}
+
+.stat-card h3 {
+    margin: 0;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.stat-card p {
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--navy);
+    margin: 5px 0 0;
+}
+
+.progress-track {
+    background: #e2e8f0;
+    height: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--green);
+    transition: width 0.2s;
+}
+
+.section-heading {
+    color: var(--navy);
+    margin: 30px 0 14px;
+}
+
+.search-box {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.subject-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.subject-card summary {
+    cursor: pointer;
+    padding: 17px 20px;
+    color: var(--navy);
+    font-weight: bold;
+    font-size: 17px;
+    background: white;
+}
+
+.subject-card summary:hover {
+    background: #f5f8fc;
+}
+
+.subject-content {
+    padding: 5px 22px 20px;
+    border-top: 1px solid var(--border);
+}
+
+.subject-content h4 {
+    color: var(--blue);
+    margin: 18px 0 8px;
+}
+
+.topic-list {
+    display: grid;
+    gap: 9px;
+}
+
+.topic {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 9px 11px;
+    background: #f7f9fc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.topic input {
+    margin-top: 5px;
+    accent-color: var(--green);
+    flex-shrink: 0;
+}
+
+.topic input:checked + span {
+    text-decoration: line-through;
+    color: var(--muted);
+}
+
+.resource-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 18px 0 28px;
+}
+
+.resource-card {
+    background: white;
+    border: 1px solid var(--border);
+    padding: 18px;
+    border-radius: 10px;
+}
+
+.resource-card h3 {
+    color: var(--navy);
+    margin-top: 0;
+    font-size: 17px;
+}
+
+.resource-card a {
+    color: var(--blue);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.resource-card a:hover {
+    text-decoration: underline;
+}
+
+.small-note {
+    color: var(--muted);
+    font-size: 13px;
+}
+
 footer {
-    background: #10264a;
+    background: var(--navy);
     color: white;
     text-align: center;
-    padding: 20px;
+    padding: 22px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+@media(max-width: 700px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .resource-links {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        gap: 10px 14px;
+    }
+
+    .subject-card summary {
+        font-size: 15px;
+    }
 }
 </style>
 </head>
+
 <body>
 
 <header>
-    <h1>GATE Computer Science</h1>
-    <p style="color:white;">GATE 2028 Preparation Portal</p>
+    <h1>GATE Computer Science & Information Technology</h1>
+    <p>GATE 2028 Preparation Portal | Official Syllabus and Learning Tracker</p>
 </header>
 
-<main>
-    <p><a href="index.html">← Back to Home</a></p>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="cs.html">GATE CS</a>
+    <a href="da.html">GATE DA</a>
+    <a href="materials.html">Study Materials</a>
+    <a href="learning.html">Learning Centre</a>
+    <a href="programming.html">Programming Centre</a>
+    <a href="resources.html">Resources</a>
+    <a href="practice.html">Practice Centre</a>
+    <a href="pyqs.html">PYQs</a>
+    <a href="planner.html">Study Planner</a>
+    <a href="progress.html">Progress Tracker</a>
+</nav>
 
-    <h2>Computer Science Preparation</h2>
+<main class="container">
+
+<section class="hero">
+    <h2>GATE CS – Complete Syllabus</h2>
+
     <p>
-        Welcome to the GATE CS learning section.
-        Learn concepts, prepare notes and practise questions.
+        Welcome to the GATE Computer Science and Information Technology
+        preparation section. This page organises the official syllabus
+        into subjects and trackable topics.
     </p>
 
-    <div class="card">
-        <h2>Engineering Mathematics</h2>
-        <p>Discrete Mathematics, Linear Algebra,
-        Calculus and Probability.</p>
+    <p>
+        Use the checkboxes to track the topics you have completed.
+        Open each subject to explore its syllabus.
+    </p>
+
+    <div class="notice">
+        <strong>Syllabus reference:</strong>
+        This page follows the revised GATE 2027 CS syllabus published
+        by IIT Madras. Check the official GATE 2028 syllabus when it
+        is released and update this page if changes are announced.
+        The topic lists below represent official syllabus coverage.
+    </div>
+</section>
+
+<section class="stats">
+    <div class="stat-card">
+        <h3>Total Topics</h3>
+        <p id="totalTopics">0</p>
     </div>
 
-    <div class="card">
-        <h2>Programming and Data Structures</h2>
-        <p>Programming, arrays, stacks, queues,
-        trees and graphs.</p>
+    <div class="stat-card">
+        <h3>Completed Topics</h3>
+        <p id="completedTopics">0</p>
     </div>
 
-    <div class="card">
-        <h2>Algorithms</h2>
-        <p>Searching, sorting, graph algorithms
-        and complexity analysis.</p>
+    <div class="stat-card">
+        <h3>Completion</h3>
+        <p id="completionPercent">0%</p>
+        <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
     </div>
+</section>
 
-    <div class="card">
-        <h2>Computer Science Core</h2>
-        <p>Digital Logic, Computer Organization,
-        Operating Systems, DBMS and Computer Networks.</p>
-    </div>
+<h2 class="section-heading">Find a Subject or Topic</h2>
 
-    <div class="card">
-        <h2>Theory of Computation</h2>
-        <p>Automata, formal languages and computability.</p>
-    </div>
+<input
+    type="search"
+    id="subjectSearch"
+    class="search-box"
+    placeholder="Search subjects or topics..."
+    aria-label="Search GATE CS syllabus"
+>
 
-    <div class="card">
-        <h2>Compiler Design</h2>
-        <p>Lexical analysis, parsing and code generation.</p>
-    </div>
+<h2 class="section-heading">Part A – Engineering Mathematics</h2>
+
+<details class="subject-card" open>
+<summary>1. Engineering Mathematics</summary>
+<div class="subject-content">
+
+<h4>Discrete Mathematics</h4>
+<div class="topic-list">
+    <label class="topic"><input type="checkbox"><span>Propositional logic and first-order logic</span></label>
+    <label class="topic"><input type="checkbox"><span>Sets, relations and functions</span></label>
+    <label class="topic"><input type="checkbox"><span>Partial orders and lattices</span></label>
+    <label class="topic"><input type="checkbox"><span>Monoids and groups</span></label>
+    <label class="topic"><input type="checkbox"><span>Graphs: connectivity, matching and colouring</span></label>
+    <label class="topic"><input type="checkbox"><span>Combinatorics: counting, recurrence relations and generating functions</span></label>
+</div>
+
+<h4>Linear Algebra</h4>
+<div class="topic-list">
+    <label class="topic"><input type="checkbox"><span>Matrices and determinants</span></label>
+    <label class="topic"><input type="checkbox"><span>Systems of linear equations</span></label>
+    <label class="topic"><input type="checkbox"><span>Eigenvalues and eigenvectors</span></label>
+    <label class="topic"><input type="checkbox"><span>LU decomposition</span></label>
+</div>
+
+<h4>Calculus</h4>
+<div class="topic-list">
+    <label class="topic"><input type="checkbox"><span>Limits, continuity and differentiability</span></label>
+    <label class="topic"><input type="checkbox"><span>Maxima and minima</span></label>
+    <label class="topic"><input type="checkbox"><span>Mean value theorem</span></label>
+    <label class="topic"><input type="checkbox"><span>Integration</span></label>
+</div>
+
+<h4>Probability and Statistics</h4>
+<div class="topic-list">
+    <label class="topic"><input type="checkbox"><span>Random variables</span></label>
+    <label class="topic"><input type="checkbox"><span>Uniform, normal and exponential distributions</span></label>
+    <label class="topic"><input type="checkbox"><span>Poisson and binomial distributions</span></label>
+    <label class="topic"><input type="checkbox"><span>Mean, median, mode and standard deviation</span></label>
+    <label class="topic"><input type="checkbox"><span>Conditional probability and Bayes' theorem</span></label>
+</div>
+
+</div>
+</details>
+
+<h2 class="section-heading">Part B – Core Computer Science Subjects</h2>
+
+<details class="subject-card">
+<summary>2. Digital Logic</summary>
+<div class="subject-content">
+
+<div class="topic-list">
+    <label class="topic"><input type="checkbox"><span>Boolean algebra</span></label>
+    <label class="topic"><input type="checkbox"><span>Boolean function minimization using algebraic techniques</span></label>
+    <label class="topic"><input type="checkbox"><span>Karnaugh maps</span></label>
+    <label class="topic"><input type="checkbox"><span>Tabular method of minimization</span></label>
+    <label class="topic"><input type="checkbox"><span>Design of combinational circuits</span></label>
+    <label class="topic"><input type="checkbox"><span>Design of sequential circuits</span></label>
+    <label class="topic"><input type="checkbox"><span>Number representation</span></label>
+    <label class="topic"><input type="checkbox"><span>Fixed-point arithmetic</span></label>
+    <label class="topic"><input type="checkbox"><span>Floating-point arithmetic</span></label>
+</div>
+
+</div>
+</details>
+
+<details class="subject-card">
+<summary>3. Computer Organization and Architecture (COA)</summary>
+<div class="subject-content">
+
+<div class="topic-list">
+    <label class="topic"><input type="checkbox"><span>Instruction sets and addressing modes</span></label>
+    <label class="topic"><input type="checkbox"><span>Design of Arithmetic and Logic Unit (ALU)</span></label>
+    <label class="topic"><input type="checkbox"><span>Hardwired control unit</span></label>
+    <label class="topic"><input type="checkbox"><span>Microprogrammed control unit</span></label>
+    <label class="topic"><input type="checkbox"><span>Memory interfacing</span></label>
+    <label class="topic"><input type="checkbox"><span>Memory hierarchy and performance</span></label>
+    <label class="topic"><input type="checkbox"><span>Cache memory mapping</span></label>
+    <label class="topic"><input type="checkbox"><span>I/O interface: interrupts and DMA</span></label>
+    <label class="topic"><input type="checkbox"><span>Instruction pipelining</span></label>
+    <label class="topic"><input type="checkbox"><span>Pipeline hazards</span></label>
+</div>
+
+</div>
+</details>
+
+<details class="subject-card">
+<summary>4. Programming and Data Structures</summary>
+<div class="subject-content">
+
+<h4>Programming</h4>
+<div class="topic-list">
+    <label class="topic"><input type="checkbox"><span>Programming in C</span></label>
+    <label class="topic"><input type="checkbox"><span>Recursion</span></label>
+</div>
+
+<h4>Data Structures</h4>
+<div class="topic-list">
+    <label class="topic"><input type="checkbox"><span>Arrays</span></label>
+    <label class="topic"><input type="checkbox"><span>Stacks</span></label>
+    <label class="topic"><input type="checkbox"><span>Queues</span></label>
+    <label class="topic"><input type="checkbox"><span>Linked lists</span></label>
+    <label class="topic"><input type="checkbox"><span>Trees</span></label>
+    <label class="topic"><input type="checkbox"><span>Binary search trees</span></label>
+    <label class="topic"><input type="checkbox"><span>Binary heaps</span></label>
+    <label class="topic"><input type="checkbox"><span>Graphs</span></label>
+</div>
+
+</div>
+</details>
+
+<details class="subject-card">
+<summary>5. Algorithms</summary>
+<div class="subject-content">
+
+<div class="topic-list">
+    <label class="topic"><input type="checkbox"><span>Searching algorithms</span></label>
+    <label class="topic"><input type="checkbox"><span>Sorting algorithms</span></label>
+    <label class="topic"><input type="checkbox"><span>Hashing</span></label>
+    <label class="topic"><input type="checkbox"><span>Asymptotic worst-case time complexity</span></label>
+    <label class="topic"><input type="checkbox"><span>Asymptotic worst-case space complexity</span></label>
+    <label class="topic"><input type="checkbox"><span>Greedy algorithm design technique</span></label>
+    <label class="topic"><input type="checkbox"><span>Dynamic programming</span></label>
+    <label class="topic"><input type="checkbox"><span>Divide-and-conquer</span></label>
+    <label class="topic"><input type="checkbox"><span>Graph traversals</span></label>
+    <label class="topic"><input type="checkbox"><span>Minimum spanning trees</span></label>
+    <label class="topic"><input type="checkbox"><span>Shortest paths</span></label>
+</div>
+
+</div>
+</details>
+
+<details class="subject-card">
+<summary>6. Theory of Computation (TOC)</summary>
+<div class="subject-content">
+
+<div class="topic-list">
+    <label class="topic"><input type="checkbox"><span>Regular expressions</span></label>
+    <label class="topic"><input type="checkbox"><span>Finite automata</span></label>
+    <label class="topic"><input type="checkbox"><span>Context-free grammars</span></label>
+    <label class="topic"><input type="checkbox"><span>Push-down automata</span></label>
+    <label class="topic"><input type="checkbox"><span>Regular languages</span></label>
+    <label class="topic"><input type="checkbox"><span>Context-free languages</span></label>
+    <label class="topic"><input type="checkbox"><span>Pumping lemma</span></label>
+    <label class="topic"><input type="checkbox"><span>Turing machines</span></label>
+    <label class="topic"><input type="checkbox"><span>Undecidability</span></label>
+</div>
+
+</div>
+</details>
+
+<details class="subject-card">
+<summary>7. Compiler Design</summary>
+<div class="subject-content">
+
+<div class="topic-list">
+    <label class="topic"><input type="checkbox"><span>Lexical analysis</span></label>
+    <label class="topic"><input type="checkbox"><span>Parsing</span></label>
+    <label class="topic"><input type="checkbox"><span>Syntax-directed translation</span></label>
+    <label class="topic"><input type="checkbox"><span>Runtime environments</span></label>
+    <label class="topic"><input type="checkbox"><span>Intermediate code generation</span></label>
+    <label class="topic"><input type="checkbox"><span>Local optimisation</span></label>
+    <label class="topic"><input type="checkbox"><span>Data-flow analysis: constant propagation</span></label>
+    <label class="topic"><input type="checkbox"><span>Data-flow analysis: liveness analysis</span></label>
+    <label class="topic"><input type="checkbox"><span>Data-flow analysis: common subexpression elimination</span></label>
+</div>
+
+</div>
+</details>
+
+<details class="subject-card">
+<summary>8. Operating Systems (OS)</summary>
+<div class="subject-content">
+
+<div class="topic-list">
+    <label class="topic"><input type="checkbox"><span>System calls</span></label>
+    <label class="topic"><input type="checkbox"><span>Processes and threads</span></label>
+    <label class="topic"><input type="checkbox"><span>Inter-process communication</span></label>
+    <label class="topic"><input type="checkbox"><span>Concurrency and synchronization</span></label>
+    <label class="topic"><input type="checkbox"><span>Deadlock</span></label>
+    <label class="topic"><input type="checkbox"><span>CPU scheduling</span></label>
+    <label class="topic"><input type="checkbox"><span>I/O scheduling</span></label>
+    <label class="topic"><input type="checkbox"><span>Memory management</span></label>
+    <label class="topic"><input type="checkbox"><span>Virtual memory</span></label>
+    <label class="topic"><input type="checkbox"><span>File systems</span></label>
+</div>
+
+</div>
+</details>
+
+<details class="subject-card">
+<summary>9. Databases (DBMS)</summary>
+<div class="subject-content">
+
+<div class="topic-list">
+    <label class="topic"><input type="checkbox"><span>Entity-Relationship (ER) model</span></label>
+    <label class="topic"><input type="checkbox"><span>Relational model</span></label>
+    <label class="topic"><input type="checkbox"><span>Relational algebra</span></label>
+    <label class="topic"><input type="checkbox"><span>Tuple calculus</span></label>
+    <label class="topic"><input type="checkbox"><span>SQL</span></label>
+    <label class="topic"><input type="checkbox"><span>Integrity constraints</span></label>
+    <label class="topic"><input type="checkbox"><span>Normal forms</span></label>
+    <label class="topic"><input type="checkbox"><span>File organization</span></label>
+    <label class="topic"><input type="checkbox"><span>Indexing: B-trees and B+ trees</span></label>
+    <label class="topic"><input type="checkbox"><span>Transactions</span></label>
+    <label class="topic"><input type="checkbox"><span>Concurrency control</span></label>
+</div>
+
+</div>
+</details>
+
+<details class="subject-card">
+<summary>10. Computer Networks (CN)</summary>
+<div class="subject-content">
+
+<div class="topic-list">
+    <label class="topic"><input type="checkbox"><span>Principles of layering</span></label>
+    <label class="topic"><input type="checkbox"><span>Switching: circuit switching</span></label>
+    <label class="topic"><input type="checkbox"><span>Switching: packet switching</span></label>
+    <label class="topic"><input type="checkbox"><span>Switching: virtual circuit</span></label>
+    <label class="topic"><input type="checkbox"><span>Network performance metrics</span></label>
+    <label class="topic"><input type="checkbox"><span>Data Link Layer: error detection</span></label>
+    <label class="topic"><input type="checkbox"><span>Medium Access Control (MAC)</span></label>
+    <label class="topic"><input type="checkbox"><span>Ethernet</span></label>
+    <label class="topic"><input type="checkbox"><span>Distance vector routing</span></label>
+    <label class="topic"><input type="checkbox"><span>Link state routing</span></label>
+    <label class="topic"><input type="checkbox"><span>IPv4 fragmentation</span></label>
+    <label class="topic"><input type="checkbox"><span>CIDR notation</span></label>
+    <label class="topic"><input type="checkbox"><span>Network Address Translation (NAT)</span></label>
+    <label class="topic"><input type="checkbox"><span>TCP: flow control</span></label>
+    <label class="topic"><input type="checkbox"><span>TCP: congestion control</span></label>
+    <label class="topic"><input type="checkbox"><span>Socket API</span></label>
+    <label class="topic"><input type="checkbox"><span>DNS</span></label>
+    <label class="topic"><input type="checkbox"><span>HTTP</span></label>
+</div>
+
+</div>
+</details>
+
+<h2 class="section-heading">Part C – General Aptitude</h2>
+
+<p>
+    General Aptitude is common to all GATE papers and carries 15 marks.
+    Its official syllabus has four sections.
+</p>
+
+<details class="subject-card">
+<summary>11. General Aptitude (GA)</summary>
+<div class="subject-content">
+
+<h4>Verbal Aptitude</h4>
+<div class="topic-list">
+    <label class="topic"><input type="checkbox"><span>Basic English grammar: tenses, articles, adjectives, prepositions, conjunctions, verb-noun agreement and other parts of speech</span></label>
+    <label class="topic"><input type="checkbox"><span>Basic vocabulary: words, idioms and phrases in context</span></label>
+    <label class="to
