@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Practice Centre | GATE 2028</title>
+
+<style>
+:root{
+  --navy:#102747;
+  --blue:#1d4e89;
+  --light:#f3f6fb;
+  --white:#fff;
+  --text:#243247;
+  --muted:#64748b;
+  --border:#dce4ef;
+  --green:#16845b;
+  --red:#c0392b;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--light);
+  color:var(--text);
+  line-height:1.65;
+}
+header{
+  background:var(--navy);
+  color:white;
+  padding:27px 18px;
+  text-align:center;
+}
+header h1{margin:0 0 7px;font-size:29px}
+header p{margin:0;color:#dce8f7}
+nav{
+  background:white;
+  padding:12px;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:9px;
+  border-bottom:1px solid var(--border);
+}
+nav a{
+  color:var(--navy);
+  text-decoration:none;
+  font-size:13px;
+  font-weight:bold;
+  padding:7px 10px;
+  border-radius:6px;
+}
+nav a:hover{background:#eaf1fa}
+.container{max-width:1100px;margin:auto;padding:20px 15px}
+.panel,.question-card{
+  background:white;
+  border:1px solid var(--border);
+  border-radius:11px;
+  padding:18px;
+  margin-bottom:16px;
+}
+h2{color:var(--navy);margin-top:0}
+h3{color:var(--blue)}
+.intro{
+  background:#eaf2fc;
+  border-left:4px solid var(--blue);
+  padding:13px 15px;
+  border-radius:5px;
+  margin:14px 0;
+}
+select,input{
+  width:100%;
+  padding:12px;
+  border:1px solid var(--border);
+  border-radius:8px;
+  font-size:15px;
+  background:white;
+  margin:7px 0 14px;
+}
+.filter-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+.question-card{
+  padding:20px;
+}
+.question-number{
+  color:var(--muted);
+  font-size:13px;
+  font-weight:bold;
+}
+.question-text{
+  font-size:17px;
+  font-weight:bold;
+  margin:12px 0;
+}
+.option{
+  display:block;
+  padding:12px;
+  margin:9px 0;
+  border:1px solid var(--border);
+  border-radius:8px;
+  cursor:pointer;
+}
+.option:hover{background:#eaf2fc}
+.option input{
+  width:auto;
+  margin:0 9px 0 0;
+}
+button{
+  background:var(--navy);
+  color:white;
+  border:0;
+  padding:11px 18px;
+  border-radius:7px;
+  font-size:14px;
+  font-weight:bold;
+  cursor:pointer;
+  margin:7px 5px 7px 0;
+}
+button:hover{background:var(--blue)}
+button:disabled{
+  opacity:.5;
+  cursor:not-allowed;
+}
+.feedback{
+  padding:13px;
+  border-radius:7px;
+  margin-top:15px;
+  display:none;
+}
+.correct{
+  background:#f0fdf4;
+  border-left:4px solid var(--green);
+}
+.incorrect{
+  background:#fef2f2;
+  border-left:4px solid var(--red);
+}
+.explanation{
+  margin-top:10px;
+  line-height:1.6;
+}
+.stats{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+}
+.stat{
+  background:#eaf2fc;
+  padding:15px;
+  text-align:center;
+  border-radius:8px;
+}
+.stat strong{
+  display:block;
+  font-size:25px;
+  color:var(--navy);
+}
+.small{font-size:13px;color:var(--muted)}
+.empty{
+  display:none;
+  padding:15px;
+  color:var(--muted);
+}
+footer{
+  background:var(--navy);
+  color:#dce8f7;
+  text-align:center;
+  padding:18px;
+  margin-top:25px;
+  font-size:13px;
+}
+@media(max-width:650px){
+  header h1{font-size:24px}
+  .container{padding:13px 10px}
+  .filter-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>GATE 2028 Practice Centre</h1>
+  <p>Topic-wise MCQs | Practice Tests | Explanations | Performance</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="cs.html">GATE CS</a>
+  <a href="da.html">GATE DA</a>
+  <a href="materials.html">Study Materials</a>
+  <a href="learning.html">Learning Centre</a>
+  <a href="programming.html">Programming Centre</a>
+  <a href="resources.html">Resources</a>
+  <a href="practice.html">Practice Centre</a>
+  <a href="pyqs.html">PYQs</a>
+  <a href="planner.html">Study Planner</a>
+  <a href="progress.html">Progress Tracker</a>
+</nav>
+
+<main class="container">
+
+<!-- WELCOME -->
+
+<section class="panel">
+  <h2>Welcome to Practice Centre</h2>
+
+  <p>
+    Practise topic-wise questions and test your understanding
+    for GATE Computer Science and GATE Data Science and
+    Artificial Intelligence.
+  </p>
+
+  <div class="intro">
+    <strong>How to use this section:</strong>
+    Select your paper, choose a subject and topic,
+    answer the questions, submit your answer and read
+    the explanation. Revise the concepts where necessary.
+  </div>
+</section>
+
+
+<!-- FIND QUESTIONS -->
+
+<section class="panel">
+  <h2>Find Practice Questions</h2>
+
+  <div class="filter-grid">
+
+    <div>
+      <label for="paperFilter"><strong>Select Paper</strong></label>
+      <select id="paperFilter">
+        <option value="all">All Papers</option>
+        <option value="cs">GATE CS</option>
+        <option value="da">GATE DA</option>
+        <option value="both">CS and DA</option>
+      </select>
+    </div>
+
+    <div>
+      <label for="subjectFilter"><strong>Select Subject</strong></label>
+      <select id="subjectFilter">
+        <option value="all">All Subjects</option>
+        <option value="maths">Engineering Mathematics</option>
+        <option value="probability">Probability and Statistics</option>
+        <option value="programming">Programming</option>
+        <option value="dsa">Data Structures</option>
+        <option value="algorithms">Algorithms</option>
+        <option value="dbms">Database Management</option>
+        <option value="os">Operating Systems</option>
+        <option value="networks">Computer Networks</option>
+        <option value="ml">Machine Learning</option>
+        <option value="ai">Artificial Intelligence</option>
+      </select>
+    </div>
+
+  </div>
+
+  <label for="topicSearch"><strong>Search Topic</strong></label>
+  <input type="search" id="topicSearch"
+    placeholder="Search a question or topic...">
+
+  <p id="questionCount" class="small"></p>
+  <p id="noQuestions" class="empty">
+    No questions match your selection.
+  </p>
+</section>
+
+
+<!-- PERFORMANCE -->
+
+<section class="panel">
+  <h2>Your Practice Performance</h2>
+
+  <div class="stats">
+
+    <div class="stat">
+      <strong id="attemptedCount">0</strong>
+      <span>Attempted</span>
+    </div>
+
+    <div class="stat">
+      <strong id="correctCount">0</strong>
+      <span>Correct</span>
+    </div>
+
+    <div class="stat">
+      <strong id="accuracyCount">0%</strong>
+      <span>Accuracy</span>
+    </div>
+
+  </div>
+
+  <p class="small">
+    Your results are saved in this browser.
+  </p>
+
+  <button type="button" id="resetStats">
+    Reset Practice Statistics
+  </button>
+</section>
+
+
+<!-- QUESTION LIBRARY -->
+
+<section id="questionLibrary">
+
+<h2>Topic-wise Practice Questions</h2>
+
+
+<!-- QUESTION 1 -->
+
+<div class="question-card"
+ data-paper="both"
+ data-subject="maths"
+ data-topic="matrices">
+
+<p class="question-number">Question 1 | Engineering Mathematics</p>
+
+<p class="question-text">
+What is the determinant of the matrix?
+</p>
+
+<div class="formula">
+A = [ 2  3 ]<br>
+    [ 1  4 ]
+</div>
+
+<label class="option">
+<input type="radio" name="q1" value="a">
+A. 4
+</label>
+
+<label class="option">
+<input type="radio" name="q1" value="b">
+B. 5
+</label>
+
+<label class="option">
+<input type="radio" name="q1" value="c">
+C. 8
+</label>
+
+<label class="option">
+<input type="radio" name="q1" value="d">
+D. 11
+</label>
+
+<button type="button" onclick="checkAnswer('q1','b','feedback1')">
+Submit Answer
+</button>
+
+<div class="feedback" id="feedback1">
+<strong>Correct answer: B. 5</strong>
+<div class="explanation">
+For a 2 × 2 matrix, determinant = ad − bc.<br>
+= (2 × 4) − (3 × 1)<br>
+= 8 − 3 = 5.
+</div>
+</div>
+
+</div>
+
+
+<!-- QUESTION 2 -->
+
+<div class="question-card"
+ data-paper="da"
+ data-subject="probability"
+ data-topic="probability">
+
+<p class="question-number">Question 2 | Probability and Statistics</p>
+
+<p class="question-text">
+A fair coin is tossed once. What is the probability of getting heads?
+</p>
+
+<label class="option">
+<input type="radio" name="q2" value="a">
+A. 0
+</label>
+
+<label class="option">
+<input type="radio" name="q2" value="b">
+B. 1/4
+</label>
+
+<label class="option">
+<input type="radio" name="q2" value="c">
+C. 1/2
+</label>
+
+<label class="option">
+<input type="radio" name="q2" value="d">
+D. 1
+</label>
+
+<button type="button" onclick="checkAnswer('q2','c','feedback2')">
+Submit Answer
+</button>
+
+<div class="feedback" id="feedback2">
+<strong>Correct answer: C. 1/2</strong>
+<div class="explanation">
+A fair coin has two equally likely outcomes:
+Heads and Tails.
+
+Probability of heads = 1/2.
+</div>
+</div>
+
+</div>
+
+
+<!-- QUESTION 3 -->
+
+<div class="question-card"
+ data-paper="both"
+ data-subject="programming"
+ data-topic="variables">
+
+<p class="question-number">Question 3 | Programming</p>
+
+<p class="question-text">
+What is the output of the following Python code?
+</p>
+
+<div class="formula">
+a = 10<br>
+b = 5<br>
+print(a + b)
+</div>
+
+<label class="option">
+<input type="radio" name="q3" value="a">
+A. 5
+</label>
+
+<label class="option">
+<input type="radio" name="q3" value="b">
+B. 10
+</label>
+
+<label class="option">
+<input type="radio" name="q3" value="c">
+C. 15
+</label>
+
+<label class="option">
+<input type="radio" name="q3" value="d">
+D. 50
+</label>
+
+<button type="button" onclick="checkAnswer('q3','c','feedback3')">
+Submit Answer
+</button>
+
+<div class="feedback" id="feedback3">
+<strong>Correct answer: C. 15</strong>
+<div class="explanation">
+The + operator performs addition.
+Therefore, 10 + 5 = 15.
+</div>
+</div>
+
+</div>
+
+
+<!-- QUESTION 4 -->
+
+<div class="question-card"
+ data-paper="both"
+ data-subject="dsa"
+ data-topic="stack">
+
+<p class="question-number">Question 4 | Data Structures</p>
+
+<p class="question-text">
+Which principle is followed by a stack?
+</p>
+
+<label class="option">
+<input type="radio" name="q4" value="a">
+A. FIFO
+</label>
+
+<label class="option">
+<input type="radio" name="q4" value="b">
+B. LIFO
+</label>
+
+<label class="option">
+<input type="radio" name="q4" value="c">
+C. Random access
+</label>
+
+<label class="option">
+<input type="radio" name="q4" value="d">
+D. Priority order
+</label>
+
+<button type="button" onclick="checkAnswer('q4','b','feedback4')">
+Submit Answer
+</button>
+
+<div class="feedback" id="feedback4">
+<strong>Correct answer: B. LIFO</strong>
+<div class="explanation">
+A stack follows Last In, First Out.
+The last inserted element is removed first.
+</div>
+</div>
+
+</div>
+
+
+<!-- QUESTION 5 -->
+
+<div class="question-card"
+ data-paper="both"
+ data-subject="algorithms"
+ data-topic="complexity">
+
+<p class="question-number">Question 5 | Algorithms</p>
+
+<p class="question-text">
+What is the time complexity of accessing an array element
+using its index?
+</p>
+
+<label class="option">
+<input type="radio" name="q5" value="a">
+A. O(n)
+</label>
+
+<label class="option">
+<input type="radio" name="q5" value="b">
+B. O(n²)
+</label>
+
+<label class="option">
+<input type="radio" name="q5" value="c">
+C. O(log n)
+</label>
+
+<label class="option">
+<input type="radio" name="q5" value="d">
+D. O(1)
+</label>
+
+<button type="button" onclick="checkAnswer('q5','d','feedback5')">
+Submit Answer
+</button>
+
+<div class="feedback" id="feedback5">
+<strong>Correct answer: D. O(1)</strong>
+<div class="explanation">
+An array supports direct indexed access.
+The element can be accessed in constant time.
+</div>
+</div>
+
+</div>
+
+
+<!-- QUESTION 6 -->
+
+<div class="question-card"
+ data-paper="cs"
+ data-subject="dbms"
+ data-topic="relational">
+
+<p class="question-number">Question 6 | Database Management</p>
+
+<p class="question-text">
+Which key uniquely identifies a row in a relational table?
+</p>
+
+<label class="option">
+<input type="radio" name="q6" value="a">
+A. Foreign key
+</label>
+
+<label class="option">
+<input type="radio" name="q6" value="b">
+B. Primary key
+</label>
+
+<label class="option">
+<input type="radio" name="q6" value="c">
+C. Secondary attribute
+</label>
+
+<label class="option">
+<input type="radio" name="q6" value="d">
+D. Duplicate key
+</label>
+
+<button type="button" onclick="checkAnswer('q6','b','feedback6')">
+Submit Answer
+</button>
+
+<div class="feedback" id="feedback6">
+<strong>Correct answer: B. Primary key</strong>
+<div class="explanation">
+A primary key uniquely identifies each row in a table.
+It cannot contain duplicate values or NULL values.
+</div>
+</div>
+
+</div>
+
+
+<!-- QUESTION 7 -->
+
+<div class="question-card"
+ data-paper="cs"
+ data-subject="os"
+ data-topic="scheduling">
+
+<p class="question-number">Question 7 | Operating Systems</p>
+
+<p class="question-text">
+Which CPU scheduling algorithm executes processes
+in the order they arrive?
+</p>
+
+<label class="option">
+<input type="radio" name="q7" value="a">
+A. Round Robin
+</label>
+
+<label class="option">
+<input type="radio" name="q7" value="b">
+B. Shortest Job First
+</label>
+
+<label class="option">
+<input type="radio" name="q7" value="c">
+C. FCFS
+</label>
+
+<label class="option">
+<input type="radio" name="q7" value="d">
+D. Priority Scheduling
+</label>
+
+<button type="button" onclick="checkAnswer('q7','c','feedback7')">
+Submit Answer
+</button>
+
+<div class="feedback" id="feedback7">
+<strong>Correct answer: C. FCFS</strong>
+<div class="explanation">
+First Come First Served executes processes
+in their order of arrival.
+</div>
+</div>
+
+</div>
+
+
+<!-- QUESTION 8 -->
+
+<div class="question-card"
+ data-paper="cs"
+ data-subject="networks"
+ data-topic="osi">
+
+<p class="question-number">Question 8 | Computer Networks</p>
+
+<p class="question-text">
+Which OSI layer is responsible for routing?
+</p>
+
+<label class="option">
+<input type="radio" name="q8" value="a">
+A. Physical layer
+</label>
+
+<label class="option">
+<input type="radio" name="q8" value="b">
+B. Data Link layer
+</label>
+
+<label class="option">
+<input type="radio" name="q8" value="c">
+C. Network layer
+</label>
+
+<label class="option">
+<input type="radio" name="q8" value="d">
+D. Application layer
+</label>
+
+<button type="button" onclick="checkAnswer('q8','c','feedback8')">
+Submit Answer
+</button>
+
+<div class="feedback" id="feedback8">
+<strong>Correct answer: C. Network layer</strong>
+<div class="explanation">
+The Network layer handles logical addressing
+and routing between networks.
+</div>
+</div>
+
+</div>
+
+
+<!-- QUESTION 9 -->
+
+<div class="question-card"
+ data-paper="da"
+ data-subject="ml"
+ data-topic="machine-learning">
+
+<p class="question-number">Question 9 | Machine Learning</p>
+
+<p class="question-text">
+Which learning method uses labelled training data?
+</p>
+
+<label class="option">
+<input type="radio" name="q9" value="a">
+A. Unsupervised Learning
+</label>
+
+<label class="option">
+<input type="radio" name="q9" value="b">
+B. Supervised Learning
+</label>
+
+<label class="option">
+<input type="radio" name="q9" value="c">
+C. Reinforcement Learning
+</label>
+
+<label class="option">
+<input type="radio" name="q9" value="d">
+D. Random Search
+</label>
+
+<button type="button" onclick="checkAnswer('q9','b','feedback9')">
+Submit Answer
+</button>
+
+<div class="feedback" id="feedback9">
+<strong>Correct answer: B. Supervised Learning</strong>
+<div class="explanation">
+Supervised learning uses labelled examples
+to learn a relationship between inputs and outputs.
+</div>
+</div>
+
+</div>
+
+
+<!-- QUESTION 10 -->
+
+<div class="question-card"
+ data-paper="da"
+ data-subject="ai"
+ data-topic="search">
+
+<p class="question-number">Question 10 | Artificial Intelligence</p>
+
+<p class="question-text">
+Which search algorithm explores nodes level by level?
+</p>
+
+<label class="option">
+<input type="radio" name="q10" value="a">
+A. Depth First Search
+</label>
+
+<label class="option">
+<input type="radio" name="q10" value="b">
+B. Breadth First Search
+</label>
+
+<label class="option">
+<input type="radio" name="q10" value="c">
+C. Random Search
+</label>
+
+<label class="option">
+<input type="radio" name="q10" value="d">
+D. Hill Climbing
+</label>
+
+<button type="button" onclick="checkAnswer('q10','b','feedback10')">
+Submit Answer
+</button>
+
+<div class="feedback" id="feedback10">
+<strong>Correct answer: B. Breadth First Search</strong>
+<div class="explanation">
+BFS explores all nodes at the current depth
+before moving to the next depth level.
+It commonly uses a queue.
+</div>
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+<p>GATE 2028 Preparation Website</p>
+<p>Learn | Practise | Revise | Improve</p>
+</footer>
+
+
+<script>
+
+/* FILTER QUESTIONS */
+
+const paperFilter = document.getElementById("paperFilter");
+const subjectFilter = document.getElementById("subjectFilter");
+const topicSearch = document.getElementById("topicSearch");
+
+const questionCards =
+document.querySelectorAll(".question-card");
+
+const questionCount =
+document.getElementById("questionCount");
+
+const noQuestions =
+document.getElementById("noQuestions");
+
+
+function filterQuestions(){
+
+    const paper = paperFilter.value;
+    const subject = subjectFilter.value;
+    const search = topicSearch.value.toLowerCase().trim();
+
+    let visible = 0;
+
+    questionCards.forEach(card => {
+
+        const cardPaper = card.dataset.paper;
+        const cardSubject = card.dataset.subject;
+        const cardText = card.innerText.toLowerCase();
+
+        const paperMatch =
+            paper === "all" ||
+            cardPaper === paper ||
+            (paper === "both" && cardPaper === "both");
+
+        const subjectMatch =
+            subject === "all" ||
+            cardSubject === subject;
+
+        const searchMatch =
+            cardText.includes(search);
+
+        if(paperMatch && subjectMatch && searchMatch){
+
+            card.style.display = "block";
+            visible++;
+
+        }else{
+
+            card.style.display = "none";
+
+        }
+
+    });
+
+    questionCount.textContent =
+        visible + " question(s) available";
+
+    noQuestions.style.display =
+        visible === 0 ? "block" : "none";
+
+}
+
+paperFilter.addEventListener("change", filterQuestions);
+subjectFilter.addEventListener("change", filterQuestions);
+topicSearch.addEventListener("input", filterQuestions);
+
+filterQuestions();
+
+
+/* PRACTICE STATISTICS */
+
+let stats = JSON.parse(
+    localStorage.getItem("gate2028-practice-stats") ||
+    '{"attempted":0,"correct":0,"answers":{}}'
+);
+
+function updateStats(){
+
+    document.getElementById("attemptedCount").textContent =
+        stats.attempted;
+
+    document.getElementById("correctCount").textContent =
+        stats.correct;
+
+    const accuracy = stats.attempted === 0
+        ? 0
+        : Math.round((stats.correct / stats.attempted) * 100);
+
+    document.getElementById("accuracyCount").textContent =
+        accuracy + "%";
+
+    localStorage.setItem(
+        "gate2028-practice-stats",
+        JSON.stringify(stats)
+    );
+
+}
+
+function checkAnswer(questionName, correctAnswer, feedbackId){
+
+    const selected = document.querySelector(
+        'input[name="' + questionName + '"]:checked'
+    );
+
+    const feedback = document.getElementById(feedbackId);
+
+    if(!selected){
+
+        alert("Please select an answer first.");
+
+        return;
+
+    }
+
+    if(stats.answers[questionName]){
+
+        feedback.style.display = "block";
+
+        return;
+
+    }
+
+    stats.attempted++;
+
+    const isCorrect = selected.value === correctAnswer;
+
+    if(isCorrect){
+
+        stats.correct++;
+
+        feedback.className = "feedback correct";
+
+    }else{
+
+        feedback.className = "feedback incorrect";
+
+        feedback.innerHTML =
+            "<strong>Incorrect answer.</strong>" +
+            feedback.innerHTML;
+
+    }
+
+    stats.answers[questionName] = {
+        answer:selected.value,
+        correct:isCorrect
+    };
+
+    feedback.style.display = "block";
+
+    updateStats();
+
+    document.querySelectorAll(
+        'input[name="' + questionName + '"]'
+    ).forEach(input => input.disabled = true);
+
+}
+
+
+/* RESTORE PREVIOUS ANSWERS */
+
+document.querySelectorAll(".question-card").forEach(card => {
+
+    const button = card.querySelector("button");
+
+    const radio = card.querySelector('input[type="radio"]');
+
+    const questionName = radio.name;
+
+    const saved = stats.answers[questionName];
+
+    if(saved){
+
+        const selected = card.querySelector(
+            'input[value="' + saved.answer + '"]'
+        );
+
+        if(selected){
+            selected.checked = true;
+        }
+
+        card.que
