@@ -1,98 +1,766 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>GATE 2028 Study Planner</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GATE 2028 | Study Planner</title>
+
 <style>
-body {
+* {
     margin: 0;
-    font-family: Arial, sans-serif;
-    background: #f1f5f9;
-    color: #172554;
+    padding: 0;
+    box-sizing: border-box;
 }
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #172554;
+    line-height: 1.6;
+}
+
 header {
     background: #102a56;
     color: white;
-    padding: 25px;
-    text-align: center;
+    padding: 25px 5%;
 }
+
+header h1 {
+    font-size: 28px;
+}
+
+header p {
+    color: #dbeafe;
+    margin-top: 5px;
+}
+
 nav {
-    background: #1e3a6d;
-    padding: 15px;
-    text-align: center;
+    background: #183b70;
+    padding: 13px 5%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
 }
+
 nav a {
     color: white;
     text-decoration: none;
-    margin: 12px;
+    font-size: 14px;
 }
+
+nav a:hover {
+    color: #93c5fd;
+}
+
 .container {
-    max-width: 900px;
+    width: 90%;
+    max-width: 1150px;
     margin: 25px auto;
-    padding: 20px;
 }
-.card {
+
+.section, .hero, .card {
     background: white;
     padding: 22px;
-    margin-bottom: 20px;
     border-radius: 12px;
+    margin-bottom: 22px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
 }
+
+.hero {
+    border-left: 5px solid #2563eb;
+}
+
 h2 {
-    color: #1e40af;
+    color: #102a56;
+    margin-bottom: 12px;
+    font-size: 22px;
 }
-li {
-    margin: 12px 0;
+
+h3 {
+    color: #1e40af;
+    margin-bottom: 8px;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+.small {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    margin-bottom: 0;
+    border: 1px solid #e2e8f0;
+    box-shadow: none;
+}
+
+.stat {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1d4ed8;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    min-width: 600px;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+th {
+    background: #eaf1ff;
+    color: #102a56;
+}
+
+tr:nth-child(even) {
+    background: #f8faff;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+label {
+    display: block;
+    margin: 10px 0;
+    color: #334155;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 14px;
+    background: white;
+}
+
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 8px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.btn {
+    display: inline-block;
+    background: #1d4ed8;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    margin: 6px 5px 6px 0;
+}
+
+.btn:hover {
+    background: #163da8;
+}
+
+.secondary {
+    background: #e8efff;
+    color: #173b75;
+}
+
+.secondary:hover {
+    background: #d5e2ff;
+}
+
+.progress-track {
+    height: 13px;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 10px 0;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0;
+    background: #2563eb;
+    transition: width 0.3s;
+}
+
+.task {
+    padding: 13px;
+    background: #f8faff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+.task.done {
+    background: #eff6ff;
+}
+
+.task input[type="checkbox"] {
+    width: auto;
+}
+
+.task label {
+    display: inline;
+}
+
+.note {
+    background: #eff6ff;
+    border-left: 4px solid #2563eb;
+    padding: 14px;
+    border-radius: 7px;
+    margin-top: 12px;
+}
+
+footer {
+    background: #102a56;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 35px;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    .container {
+        width: 94%;
+    }
 }
 </style>
 </head>
+
 <body>
 
 <header>
-<h1>GATE 2028 Study Planner</h1>
-<p>Plan • Learn • Practice • Revise</p>
+    <h1>GATE 2028 Preparation</h1>
+    <p>Daily and Weekly Study Planner</p>
 </header>
 
 <nav>
-<a href="index.html">Home</a>
-<a href="cs.html">GATE CS</a>
-<a href="da.html">GATE DA</a>
-<a href="planner.html">Study Planner</a>
+    <a href="index.html">Home</a>
+    <a href="cs.html">GATE CS</a>
+    <a href="da.html">GATE DA</a>
+    <a href="materials.html">Study Materials</a>
+    <a href="learning.html">Learning Centre</a>
+    <a href="programming.html">Programming</a>
+    <a href="resources.html">Resources</a>
+    <a href="practice.html">Practice</a>
+    <a href="pyqs.html">PYQs</a>
+    <a href="planner.html">Planner</a>
+    <a href="progress.html">Progress</a>
 </nav>
 
-<div class="container">
+<main class="container">
 
-<div class="card">
-<h2>Daily Study Schedule</h2>
-<ul>
-<li>Morning: 1 hour – Mathematics and Aptitude</li>
-<li>Evening: 1 hour – Programming</li>
-<li>Evening: 1 hour – DSA and Algorithms</li>
-<li>Evening: 1 hour – CS/DA subjects and revision</li>
-</ul>
-</div>
+    <section class="hero">
+        <h2>Welcome to Your Study Planner</h2>
+        <p>
+            Plan your preparation, organize daily study sessions, complete
+            weekly targets and track your consistency for GATE 2028.
+        </p>
+        <p>
+            Your current daily study target is 4 hours: 1 hour in the morning
+            and 3 hours in the evening.
+        </p>
+        <div class="note">
+            Use this planner as a guide. Adjust your schedule during college
+            examinations, practicals and other academic commitments.
+        </div>
+    </section>
 
-<div class="card">
-<h2>Daily Checklist</h2>
-<ul>
-<li>Study concepts</li>
-<li>Prepare short notes</li>
-<li>Solve practice questions</li>
-<li>Practice previous-year questions</li>
-<li>Revise completed topics</li>
-</ul>
-</div>
+    <section class="section">
+        <h2>1. Your Study Dashboard</h2>
 
-<div class="card">
-<h2>Preparation Goals</h2>
-<ul>
-<li>Build strong programming fundamentals</li>
-<li>Complete Engineering Mathematics</li>
-<li>Develop DSA and problem-solving skills</li>
-<li>Study core GATE CS subjects</li>
-<li>Learn Statistics, Machine Learning and AI</li>
-<li>Practice mock tests and PYQs</li>
-</ul>
-</div>
+        <div class="grid">
+            <div class="card">
+                <p class="small">Daily target</p>
+                <div class="stat">4 hrs</div>
+                <p>Morning + evening</p>
+            </div>
 
-</div>
-</body>
-</html>
+            <div class="card">
+                <p class="small">Weekly target</p>
+                <div class="stat">28 hrs</div>
+                <p>Based on 7 study days</p>
+            </div>
+
+            <div class="card">
+                <p class="small">Tasks completed</p>
+                <div class="stat" id="completedCount">0</div>
+                <p>Saved planner tasks</p>
+            </div>
+
+            <div class="card">
+                <p class="small">Task completion</p>
+                <div class="stat" id="completionPercent">0%</div>
+                <p>Overall planner progress</p>
+            </div>
+        </div>
+
+        <div class="progress-track">
+            <div class="progress-fill" id="overallProgress"></div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>2. Daily Study Timetable</h2>
+        <p>Suggested allocation of your 4 daily study hours.</p>
+
+        <div class="table-wrap">
+            <table>
+                <tr>
+                    <th>Session</th>
+                    <th>Duration</th>
+                    <th>Activity</th>
+                    <th>Purpose</th>
+                </tr>
+
+                <tr>
+                    <td>Morning</td>
+                    <td>1 hour</td>
+                    <td>Engineering Mathematics / Aptitude</td>
+                    <td>Concept learning and problem solving</td>
+                </tr>
+
+                <tr>
+                    <td>Evening 1</td>
+                    <td>1 hour</td>
+                    <td>Core CS or DA subject</td>
+                    <td>Learn concepts</td>
+                </tr>
+
+                <tr>
+                    <td>Evening 2</td>
+                    <td>1 hour</td>
+                    <td>Programming / DSA</td>
+                    <td>Coding and implementation</td>
+                </tr>
+
+                <tr>
+                    <td>Evening 3</td>
+                    <td>1 hour</td>
+                    <td>PYQs / MCQs / Revision</td>
+                    <td>Practice and recall</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="note">
+            You can rotate CS and DA subjects across the week.
+            Keep regular time for mathematics, programming and aptitude.
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>3. Weekly Study Plan</h2>
+
+        <div class="table-wrap">
+            <table>
+                <tr>
+                    <th>Day</th>
+                    <th>Morning – 1 hour</th>
+                    <th>Evening – 3 hours</th>
+                </tr>
+
+                <tr>
+                    <td>Monday</td>
+                    <td>Engineering Mathematics</td>
+                    <td>CS Subject + C Programming + PYQs</td>
+                </tr>
+
+                <tr>
+                    <td>Tuesday</td>
+                    <td>Probability and Statistics</td>
+                    <td>DA Subject + Python + Practice</td>
+                </tr>
+
+                <tr>
+                    <td>Wednesday</td>
+                    <td>Engineering Mathematics</td>
+                    <td>CS Subject + DSA + PYQs</td>
+                </tr>
+
+                <tr>
+                    <td>Thursday</td>
+                    <td>Probability and Statistics</td>
+                    <td>DA Subject + Python + Practice</td>
+                </tr>
+
+                <tr>
+                    <td>Friday</td>
+                    <td>General Aptitude</td>
+                    <td>CS Subject + DSA + PYQs</td>
+                </tr>
+
+                <tr>
+                    <td>Saturday</td>
+                    <td>Mathematics Revision</td>
+                    <td>DA Subject + Programming + MCQs</td>
+                </tr>
+
+                <tr>
+                    <td>Sunday</td>
+                    <td>Aptitude Revision</td>
+                    <td>Weekly Revision + Test + Error Analysis</td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>4. Daily Task Tracker</h2>
+        <p>Add your daily study tasks and mark them complete.</p>
+
+        <div class="controls">
+            <label>
+                Task name
+                <input type="text" id="taskName" placeholder="Example: Study matrices">
+            </label>
+
+            <label>
+                Subject
+                <select id="taskSubject">
+                    <option value="Engineering Mathematics">Engineering Mathematics</option>
+                    <option value="Probability and Statistics">Probability and Statistics</option>
+                    <option value="General Aptitude">General Aptitude</option>
+                    <option value="C Programming">C Programming</option>
+                    <option value="Python">Python</option>
+                    <option value="DSA">DSA</option>
+                    <option value="GATE CS">GATE CS</option>
+                    <option value="GATE DA">GATE DA</option>
+                    <option value="PYQs">PYQs</option>
+                    <option value="Revision">Revision</option>
+                    <option value="Mock Test">Mock Test</option>
+                </select>
+            </label>
+
+            <label>
+                Study date
+                <input type="date" id="taskDate">
+            </label>
+        </div>
+
+        <button class="btn" onclick="addTask()">Add Task</button>
+
+        <div id="taskList"></div>
+    </section>
+
+    <section class="section">
+        <h2>5. Weekly Targets</h2>
+        <p>Use this checklist to monitor your weekly preparation.</p>
+
+        <div id="weeklyTasks">
+            <div class="task">
+                <input type="checkbox" class="weekly-check">
+                Complete planned mathematics topics.
+            </div>
+
+            <div class="task">
+                <input type="checkbox" class="weekly-check">
+                Complete planned CS subject topics.
+            </div>
+
+            <div class="task">
+                <input type="checkbox" class="weekly-check">
+                Complete planned DA subject topics.
+            </div>
+
+            <div class="task">
+                <input type="checkbox" class="weekly-check">
+                Practise programming and DSA.
+            </div>
+
+            <div class="task">
+                <input type="checkbox" class="weekly-check">
+                Solve topic-wise PYQs.
+            </div>
+
+            <div class="task">
+                <input type="checkbox" class="weekly-check">
+                Revise previous topics.
+            </div>
+
+            <div class="task">
+                <input type="checkbox" class="weekly-check">
+                Attempt one weekly practice test.
+            </div>
+
+            <div class="task">
+                <input type="checkbox" class="weekly-check">
+                Analyse mistakes and prepare next week's targets.
+            </div>
+        </div>
+
+        <p class="small" id="weeklyProgressText">0 of 8 weekly targets completed.</p>
+        <div class="progress-track">
+            <div class="progress-fill" id="weeklyProgress"></div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>6. Study Notes and Reflection</h2>
+
+        <label>
+            What did you learn today?
+            <textarea id="dailyReflection" placeholder="Write the topics and concepts you studied today..."></textarea>
+        </label>
+
+        <label>
+            What was difficult?
+            <textarea id="dailyDifficulty" placeholder="Write the topics or questions you found difficult..."></textarea>
+        </label>
+
+        <label>
+            What should you revise tomorrow?
+            <textarea id="tomorrowRevision" placeholder="Write your revision targets..."></textarea>
+        </label>
+
+        <button class="btn" onclick="saveReflection()">Save Reflection</button>
+        <p class="small" id="reflectionMessage"></p>
+    </section>
+
+    <section class="section">
+        <h2>7. Important Study Rules</h2>
+
+        <div class="checklist">
+            <label><input type="checkbox"> Study concepts before attempting questions.</label>
+            <label><input type="checkbox"> Practise questions regularly.</label>
+            <label><input type="checkbox"> Solve PYQs topic-wise.</label>
+            <label><input type="checkbox"> Maintain a formula and revision notebook.</label>
+            <label><input type="checkbox"> Revise difficult concepts regularly.</label>
+            <label><input type="checkbox"> Analyse every mock test.</label>
+            <label><input type="checkbox"> Track progress honestly.</label>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>8. Planner Management</h2>
+        <p class="small">
+            Your tasks, weekly checklist and reflections are saved in this
+            browser on this device. Clearing browser data may remove them.
+        </p>
+
+        <button class="btn secondary" onclick="exportTasks()">
+            Export Tasks
+        </button>
+
+        <button class="btn" onclick="resetPlanner()">
+            Reset Planner Data
+        </button>
+    </section>
+
+    <section class="section">
+        <h2>9. Quick Links</h2>
+
+        <div class="grid">
+            <div class="card">
+                <h3>Study Materials</h3>
+                <p>Read subject-wise notes and concepts.</p>
+                <a class="btn secondary" href="materials.html">Open</a>
+            </div>
+
+            <div class="card">
+                <h3>Practice Centre</h3>
+                <p>Practise topic-wise questions.</p>
+                <a class="btn secondary" href="practice.html">Open</a>
+            </div>
+
+            <div class="card">
+                <h3>PYQs</h3>
+                <p>Solve previous year questions.</p>
+                <a class="btn secondary" href="pyqs.html">Open</a>
+            </div>
+
+            <div class="card">
+                <h3>Progress Tracker</h3>
+                <p>Monitor your overall preparation.</p>
+                <a class="btn secondary" href="progress.html">Open</a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>GATE 2028 Preparation | Study Planner</p>
+    <p class="small">Consistency and revision are key to preparation.</p>
+</footer>
+
+<script>
+const STORAGE_KEY = "gate2028_planner_tasks";
+const WEEKLY_KEY = "gate2028_planner_weekly";
+const REFLECTION_KEY = "gate2028_planner_reflection";
+
+let tasks = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+
+function saveTasks() {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(tasks));
+    renderTasks();
+}
+
+function addTask() {
+    const name = document.getElementById("taskName").value.trim();
+    const subject = document.getElementById("taskSubject").value;
+    const date = document.getElementById("taskDate").value;
+
+    if (!name || !date) {
+        alert("Please enter a task name and study date.");
+        return;
+    }
+
+    tasks.push({
+        id: Date.now(),
+        name,
+        subject,
+        date,
+        completed: false
+    });
+
+    document.getElementById("taskName").value = "";
+    saveTasks();
+}
+
+function toggleTask(id) {
+    tasks = tasks.map(task => {
+        if (task.id === id) {
+            task.completed = !task.completed;
+        }
+        return task;
+    });
+
+    saveTasks();
+}
+
+function deleteTask(id) {
+    tasks = tasks.filter(task => task.id !== id);
+    saveTasks();
+}
+
+function renderTasks() {
+    const list = document.getElementById("taskList");
+    list.innerHTML = "";
+
+    const sortedTasks = [...tasks].sort((a, b) =>
+        a.date.localeCompare(b.date)
+    );
+
+    if (sortedTasks.length === 0) {
+        list.innerHTML = "<p class='small'>No tasks added yet.</p>";
+    }
+
+    sortedTasks.forEach(task => {
+        const div = document.createElement("div");
+        div.className = "task" + (task.completed ? " done" : "");
+
+        const label = document.createElement("label");
+        const checkbox = document.createElement("input");
+        checkbox.type = "checkbox";
+        checkbox.checked = task.completed;
+        checkbox.addEventListener("change", () => toggleTask(task.id));
+
+        label.appendChild(checkbox);
+        label.appendChild(document.createTextNode(" " + task.name));
+
+        const info = document.createElement("p");
+        info.className = "small";
+        info.textContent = task.subject + " | " + task.date;
+
+        const del = document.createElement("button");
+        del.className = "btn secondary";
+        del.textContent = "Delete";
+        del.addEventListener("click", () => deleteTask(task.id));
+
+        div.appendChild(label);
+        div.appendChild(info);
+        div.appendChild(del);
+
+        list.appendChild(div);
+    });
+
+    updateStats();
+}
+
+function updateStats() {
+    const total = tasks.length;
+    const completed = tasks.filter(task => task.completed).length;
+    const percent = total === 0 ? 0 : Math.round(completed / total * 100);
+
+    document.getElementById("completedCount").textContent = completed;
+    document.getElementById("completionPercent").textContent = percent + "%";
+    document.getElementById("overallProgress").style.width = percent + "%";
+}
+
+// Weekly checklist
+const weeklyChecks = document.querySelectorAll(".weekly-check");
+const savedWeekly = JSON.parse(localStorage.getItem(WEEKLY_KEY) || "[]");
+
+weeklyChecks.forEach((check, index) => {
+    check.checked = savedWeekly[index] || false;
+
+    check.addEventListener("change", saveWeekly);
+});
+
+function saveWeekly() {
+    const values = Array.from(weeklyChecks).map(check => check.checked);
+    localStorage.setItem(WEEKLY_KEY, JSON.stringify(values));
+    updateWeeklyProgress();
+}
+
+function updateWeeklyProgress() {
+    const done = Array.from(weeklyChecks).filter(check => check.checked).length;
+    const total = weeklyChecks.length;
+    const percent = Math.round(done / total * 100);
+
+    document.getElementById("weeklyProgressText").textContent =
+        done + " of " + total + " weekly targets completed.";
+
+    document.getElementById("weeklyProgress").style.width = percent + "%";
+}
+
+// Reflections
+function saveReflection() {
+    const reflection = {
+        learned: document.getElementById("dailyReflection").value,
+        difficult: document.getElementById("dailyDifficulty").value,
+        tomorrow: document.getElementById("tomorrowRevision").value
+    };
+
+    localStorage.setItem(REFLECTION_KEY, JSON.stringify(reflection));
+    document.getElementById("reflectionMessage").textContent =
+        "Reflection saved successfully in this browser.";
+}
+
+function loadReflection() {
+    const saved = JSON.parse(localStorage.getItem(REFLECTION_KEY) || "null");
+
+    if (saved) {
+        document.getElementById("dailyReflection").value = saved.learned || "";
+        document.getElementById("dailyDifficulty").value = saved.difficult || "";
+        document.getElementById("tomorrowRevision").value = saved.tomorrow || "";
+    }
+}
+
+// Export tasks
+function exportTasks() {
+    const content = [
+        "GATE 2028 STUDY PLANNER",
+       
