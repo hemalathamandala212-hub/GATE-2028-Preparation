@@ -1,0 +1,612 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GATE 2028 | Previous Year Questions</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #172554;
+    line-height: 1.6;
+}
+
+header {
+    background: #102a56;
+    color: white;
+    padding: 25px 5%;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 6px;
+}
+
+header p {
+    color: #dbeafe;
+}
+
+nav {
+    background: #183b70;
+    padding: 13px 5%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #93c5fd;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 25px auto;
+}
+
+.hero, .section, .card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    margin-bottom: 22px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.hero {
+    border-left: 5px solid #2563eb;
+}
+
+h2 {
+    color: #102a56;
+    margin-bottom: 12px;
+    font-size: 22px;
+}
+
+h3 {
+    color: #1e40af;
+    margin-bottom: 8px;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+.small {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    margin-bottom: 0;
+    border: 1px solid #e2e8f0;
+    box-shadow: none;
+}
+
+.card p {
+    color: #475569;
+}
+
+.btn {
+    display: inline-block;
+    background: #1d4ed8;
+    color: white;
+    padding: 9px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 8px;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #163da8;
+}
+
+.secondary {
+    background: #e8efff;
+    color: #173b75;
+}
+
+.secondary:hover {
+    background: #d5e2ff;
+}
+
+.controls {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+    margin: 15px 0;
+}
+
+input, select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 14px;
+    background: white;
+}
+
+.paper-card {
+    background: #f8faff;
+    border: 1px solid #dbeafe;
+    border-radius: 9px;
+    padding: 17px;
+    margin-bottom: 12px;
+}
+
+.paper-card h3 {
+    margin-bottom: 5px;
+}
+
+.paper-card p {
+    margin-bottom: 5px;
+}
+
+.tag {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1e40af;
+    padding: 3px 9px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin: 5px 5px 5px 0;
+}
+
+.note {
+    background: #eff6ff;
+    border-left: 4px solid #2563eb;
+    padding: 14px;
+    border-radius: 7px;
+    margin-top: 12px;
+}
+
+.checklist label {
+    display: block;
+    padding: 8px 0;
+    color: #334155;
+}
+
+.checklist input {
+    width: auto;
+    margin-right: 8px;
+}
+
+footer {
+    background: #102a56;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 35px;
+}
+
+.hidden {
+    display: none;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    nav {
+        gap: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>GATE 2028 Preparation</h1>
+    <p>Previous Year Questions – GATE CS and GATE DA</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="cs.html">GATE CS</a>
+    <a href="da.html">GATE DA</a>
+    <a href="materials.html">Study Materials</a>
+    <a href="learning.html">Learning Centre</a>
+    <a href="programming.html">Programming</a>
+    <a href="resources.html">Resources</a>
+    <a href="practice.html">Practice</a>
+    <a href="pyqs.html">PYQs</a>
+    <a href="planner.html">Planner</a>
+    <a href="progress.html">Progress</a>
+</nav>
+
+<main class="container">
+
+    <section class="hero">
+        <h2>Welcome to Previous Year Questions</h2>
+
+        <p>
+            Previous Year Questions are an important part of GATE preparation.
+            They help you understand the examination pattern, question difficulty,
+            important concepts and the way questions are framed.
+        </p>
+
+        <p>
+            Use this section to practise GATE Computer Science (CS) and
+            Data Science and Artificial Intelligence (DA) questions.
+        </p>
+
+        <div class="note">
+            <strong>Important:</strong>
+            GATE CS has a longer question-paper history. GATE DA was introduced
+            in 2024, so its previous-year paper collection begins from 2024.
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>1. Select Your GATE Paper</h2>
+
+        <div class="grid">
+            <div class="card">
+                <h3>GATE Computer Science (CS)</h3>
+                <p>Practise questions from the core Computer Science subjects.</p>
+                <span class="tag">2013–2026</span>
+                <p class="small">Recommended: Topic-wise practice followed by full papers.</p>
+                <button class="btn" onclick="selectPaper('CS')">
+                    Explore CS PYQs
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>GATE Data Science and AI (DA)</h3>
+                <p>Practise questions from mathematics, programming, statistics,
+                machine learning and artificial intelligence.</p>
+                <span class="tag">2024–2026</span>
+                <p class="small">Recommended: Solve every available DA paper.</p>
+                <button class="btn" onclick="selectPaper('DA')">
+                    Explore DA PYQs
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="paperLibrary">
+        <h2>2. Find Previous Year Papers</h2>
+
+        <p>Choose a paper, select a year and search for a topic.</p>
+
+        <div class="controls">
+            <select id="paperFilter">
+                <option value="ALL">All Papers</option>
+                <option value="CS">GATE CS</option>
+                <option value="DA">GATE DA</option>
+            </select>
+
+            <select id="yearFilter">
+                <option value="ALL">All Years</option>
+            </select>
+
+            <input
+                type="text"
+                id="topicSearch"
+                placeholder="Search subject or topic..."
+            >
+        </div>
+
+        <p class="small" id="resultCount"></p>
+
+        <div id="paperList">
+
+            <!-- CS PAPERS -->
+
+            <div class="paper-card" data-paper="CS" data-year="2026"
+                 data-topic="computer science mathematics algorithms operating systems dbms networks">
+                <h3>GATE CS 2026</h3>
+                <span class="tag">Computer Science</span>
+                <span class="tag">2026</span>
+                <p>Previous year question paper and answer key.</p>
+                <a class="btn" href="https://gate2026.iitg.ac.in/"
+                   target="_blank" rel="noopener">
+                    Visit Official GATE 2026 Website
+                </a>
+            </div>
+
+            <div class="paper-card" data-paper="CS" data-year="2025"
+                 data-topic="computer science mathematics algorithms operating systems dbms networks">
+                <h3>GATE CS 2025</h3>
+                <span class="tag">Computer Science</span>
+                <span class="tag">2025</span>
+                <p>Previous year question paper and answer key.</p>
+                <a class="btn" href="https://gate2025.iitr.ac.in/"
+                   target="_blank" rel="noopener">
+                    Visit Official GATE 2025 Website
+                </a>
+            </div>
+
+            <div class="paper-card" data-paper="CS" data-year="2024"
+                 data-topic="computer science mathematics algorithms operating systems dbms networks">
+                <h3>GATE CS 2024</h3>
+                <span class="tag">Computer Science</span>
+                <span class="tag">2024</span>
+                <p>Previous year question paper and answer key.</p>
+                <a class="btn" href="https://gate2024.iisc.ac.in/"
+                   target="_blank" rel="noopener">
+                    Visit Official GATE 2024 Website
+                </a>
+            </div>
+
+            <div class="paper-card" data-paper="CS" data-year="2023"
+                 data-topic="computer science mathematics algorithms operating systems dbms networks">
+                <h3>GATE CS 2023</h3>
+                <span class="tag">Computer Science</span>
+                <span class="tag">2023</span>
+                <p>Previous year question paper and answer key.</p>
+                <a class="btn" href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus"
+                   target="_blank" rel="noopener">
+                    Find Official Paper Archive
+                </a>
+            </div>
+
+            <div class="paper-card" data-paper="CS" data-year="2022"
+                 data-topic="computer science mathematics algorithms operating systems dbms networks">
+                <h3>GATE CS 2022</h3>
+                <span class="tag">Computer Science</span>
+                <span class="tag">2022</span>
+                <p>Previous year question paper and answer key.</p>
+                <a class="btn" href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus"
+                   target="_blank" rel="noopener">
+                    Find Official Paper Archive
+                </a>
+            </div>
+
+            <div class="paper-card" data-paper="CS" data-year="2021"
+                 data-topic="computer science mathematics algorithms operating systems dbms networks">
+                <h3>GATE CS 2021</h3>
+                <span class="tag">Computer Science</span>
+                <span class="tag">2021</span>
+                <p>Previous year question paper and answer key.</p>
+                <a class="btn" href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus"
+                   target="_blank" rel="noopener">
+                    Find Official Paper Archive
+                </a>
+            </div>
+
+            <div class="paper-card" data-paper="CS" data-year="2020"
+                 data-topic="computer science mathematics algorithms operating systems dbms networks">
+                <h3>GATE CS 2020</h3>
+                <span class="tag">Computer Science</span>
+                <span class="tag">2020</span>
+                <p>Previous year question paper and answer key.</p>
+                <a class="btn" href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus"
+                   target="_blank" rel="noopener">
+                    Find Official Paper Archive
+                </a>
+            </div>
+
+            <div class="paper-card" data-paper="CS" data-year="2019"
+                 data-topic="computer science mathematics algorithms operating systems dbms networks">
+                <h3>GATE CS 2019</h3>
+                <span class="tag">Computer Science</span>
+                <span class="tag">2019</span>
+                <p>Previous year question paper and answer key.</p>
+                <a class="btn" href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus"
+                   target="_blank" rel="noopener">
+                    Find Official Paper Archive
+                </a>
+            </div>
+
+            <div class="paper-card" data-paper="CS" data-year="2018"
+                 data-topic="computer science mathematics algorithms operating systems dbms networks">
+                <h3>GATE CS 2018</h3>
+                <span class="tag">Computer Science</span>
+                <span class="tag">2018</span>
+                <p>Previous year question paper and answer key.</p>
+                <a class="btn" href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus"
+                   target="_blank" rel="noopener">
+                    Find Official Paper Archive
+                </a>
+            </div>
+
+            <div class="paper-card" data-paper="CS" data-year="2017"
+                 data-topic="computer science mathematics algorithms operating systems dbms networks">
+                <h3>GATE CS 2017</h3>
+                <span class="tag">Computer Science</span>
+                <span class="tag">2017</span>
+                <p>Previous year question paper and answer key.</p>
+                <a class="btn" href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus"
+                   target="_blank" rel="noopener">
+                    Find Official Paper Archive
+                </a>
+            </div>
+
+            <div class="paper-card" data-paper="CS" data-year="2016"
+                 data-topic="computer science mathematics algorithms operating systems dbms networks">
+                <h3>GATE CS 2016</h3>
+                <span class="tag">Computer Science</span>
+                <span class="tag">2016</span>
+                <p>Previous year question paper and answer key.</p>
+                <a class="btn" href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus"
+                   target="_blank" rel="noopener">
+                    Find Official Paper Archive
+                </a>
+            </div>
+
+            <div class="paper-card" data-paper="CS" data-year="2015"
+                 data-topic="computer science mathematics algorithms operating systems dbms networks">
+                <h3>GATE CS 2015</h3>
+                <span class="tag">Computer Science</span>
+                <span class="tag">2015</span>
+                <p>Previous year question paper and answer key.</p>
+                <a class="btn" href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus"
+                   target="_blank" rel="noopener">
+                    Find Official Paper Archive
+                </a>
+            </div>
+
+            <div class="paper-card" data-paper="CS" data-year="2014"
+                 data-topic="computer science mathematics algorithms operating systems dbms networks">
+                <h3>GATE CS 2014</h3>
+                <span class="tag">Computer Science</span>
+                <span class="tag">2014</span>
+                <p>Previous year question paper and answer key.</p>
+                <a class="btn" href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus"
+                   target="_blank" rel="noopener">
+                    Find Official Paper Archive
+                </a>
+            </div>
+
+            <div class="paper-card" data-paper="CS" data-year="2013"
+                 data-topic="computer science mathematics algorithms operating systems dbms networks">
+                <h3>GATE CS 2013</h3>
+                <span class="tag">Computer Science</span>
+                <span class="tag">2013</span>
+                <p>Previous year question paper and answer key.</p>
+                <a class="btn" href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus"
+                   target="_blank" rel="noopener">
+                    Find Official Paper Archive
+                </a>
+            </div>
+
+            <!-- DA PAPERS -->
+
+            <div class="paper-card" data-paper="DA" data-year="2026"
+                 data-topic="data science probability statistics linear algebra machine learning artificial intelligence">
+                <h3>GATE DA 2026</h3>
+                <span class="tag">Data Science and AI</span>
+                <span class="tag">2026</span>
+                <p>Previous year question paper and answer key.</p>
+                <a class="btn" href="https://gate2026.iitg.ac.in/"
+                   target="_blank" rel="noopener">
+                    Visit Official GATE 2026 Website
+                </a>
+            </div>
+
+            <div class="paper-card" data-paper="DA" data-year="2025"
+                 data-topic="data science probability statistics linear algebra machine learning artificial intelligence">
+                <h3>GATE DA 2025</h3>
+                <span class="tag">Data Science and AI</span>
+                <span class="tag">2025</span>
+                <p>Previous year question paper and answer key.</p>
+                <a class="btn" href="https://gate2025.iitr.ac.in/"
+                   target="_blank" rel="noopener">
+                    Visit Official GATE 2025 Website
+                </a>
+            </div>
+
+            <div class="paper-card" data-paper="DA" data-year="2024"
+                 data-topic="data science probability statistics linear algebra machine learning artificial intelligence">
+                <h3>GATE DA 2024</h3>
+                <span class="tag">Data Science and AI</span>
+                <span class="tag">2024</span>
+                <p>Previous year question paper and answer key.</p>
+                <a class="btn" href="https://gate2024.iisc.ac.in/"
+                   target="_blank" rel="noopener">
+                    Visit Official GATE 2024 Website
+                </a>
+            </div>
+
+        </div>
+
+        <div class="note">
+            <strong>Paper download note:</strong>
+            These links open the relevant official GATE websites or the official
+            archive page. They are not direct PDF links. Locate the question
+            paper and answer key on the official website. Some older papers
+            may be available through the archive rather than their original
+            examination website.
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>3. Subject-wise PYQ Practice</h2>
+        <p>Practise questions after completing each topic.</p>
+
+        <div class="grid">
+            <div class="card">
+                <h3>Engineering Mathematics</h3>
+                <p>Linear algebra, calculus, discrete mathematics and numerical methods.</p>
+                <span class="tag">CS</span>
+                <span class="tag">DA</span>
+            </div>
+
+            <div class="card">
+                <h3>Probability and Statistics</h3>
+                <p>Probability distributions, expectation, variance and statistical inference.</p>
+                <span class="tag">DA</span>
+            </div>
+
+            <div class="card">
+                <h3>Programming and DSA</h3>
+                <p>Programming concepts, trees, graphs, stacks, queues and algorithms.</p>
+                <span class="tag">CS</span>
+                <span class="tag">DA</span>
+            </div>
+
+            <div class="card">
+                <h3>Database Management</h3>
+                <p>SQL, relational algebra, normalization and transactions.</p>
+                <span class="tag">CS</span>
+                <span class="tag">DA</span>
+            </div>
+
+            <div class="card">
+                <h3>Operating Systems</h3>
+                <p>Processes, scheduling, synchronization, memory and file systems.</p>
+                <span class="tag">CS</span>
+            </div>
+
+            <div class="card">
+                <h3>Computer Networks</h3>
+                <p>Network layers, protocols, routing and error control.</p>
+                <span class="tag">CS</span>
+            </div>
+
+            <div class="card">
+                <h3>Machine Learning</h3>
+                <p>Regression, classification, clustering and model evaluation.</p>
+                <span class="tag">DA</span>
+            </div>
+
+            <div class="card">
+                <h3>Artificial Intelligence</h3>
+                <p>Search algorithms, reasoning and basic AI concepts.</p>
+                <span class="tag">DA</span>
+            </div>
+        </div>
+
+        <p style="margin-top:16px">
+            <a class="btn secondary" href="materials.html">Open Study Materials</a>
+            <a class="btn secondary" href="practice.html">Open Practice Centre</a>
+        </p>
+    </section>
+
+    <section class="section">
+        <h2>4. How to Solve PYQs</h2>
+
+        <div class="checklist">
+            <label><input type="checkbox"> Complete the topic from study materials.</label>
+            <label><input type="checkbox"> Solve topic-wise PYQs without seeing the solution.</label>
+            <lab
